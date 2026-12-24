@@ -1,0 +1,1962 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Al-Rahman Hospital, Balrampur — 24×7 Multi-Specialty & Emergency Care</title>
+  <meta name="description" content="Al-Rahman Hospital, Civil Lines, Bus Station Rd, Balrampur (UP) — 24×7 Emergency, ENT, Eye Care, Surgery, Gynecology, Ayushman Bharat PM-JAY empanelled hospital." />
+  <link rel="stylesheet" href="shared/styles.css" />
+  <style>
+    /* Hero */
+    .hero {
+      padding: 46px 0 64px;
+      background:
+        radial-gradient(circle at 88% 12%, rgba(20, 184, 166, 0.14), transparent 42%),
+        radial-gradient(circle at 12% 88%, rgba(6, 48, 66, 0.08), transparent 45%),
+        linear-gradient(180deg, #f0f7fa 0%, var(--bg) 100%);
+    }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.08fr 0.92fr;
+      gap: 44px;
+      align-items: center;
+    }
+    .hero-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: #fff;
+      border: 1px solid var(--border);
+      padding: 7px 14px;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: var(--navy-900);
+      box-shadow: var(--shadow-sm);
+      margin-bottom: 20px;
+    }
+    .hero-title {
+      margin: 0 0 18px;
+      font-size: clamp(2.25rem, 4.5vw, 3.65rem);
+      line-height: 1.08;
+      letter-spacing: -0.032em;
+      color: var(--navy-950);
+      font-weight: 800;
+    }
+    .hero-title span {
+      color: var(--teal-600);
+    }
+    .hero-desc {
+      margin: 0 0 28px;
+      font-size: 1.06rem;
+      color: var(--text-muted);
+      max-width: 560px;
+    }
+    .hero-ctas {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 28px;
+    }
+    .hero-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 18px;
+      align-items: center;
+      font-size: 0.88rem;
+      color: var(--text-muted);
+      font-weight: 600;
+    }
+    .rating-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: #fff;
+      border: 1px solid var(--border);
+      padding: 6px 12px;
+      border-radius: 10px;
+      color: var(--navy-900);
+      font-weight: 700;
+    }
+    .star-gold { color: var(--amber-500); }
+
+    .hero-visual {
+      position: relative;
+    }
+    .hero-img-wrap {
+      border-radius: 28px;
+      overflow: hidden;
+      box-shadow: var(--shadow-lg);
+      border: 6px solid #fff;
+      aspect-ratio: 4 / 3;
+      background: var(--navy-900);
+    }
+    .hero-img-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+    .floating-card {
+      position: absolute;
+      background: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(12px);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 13px 16px;
+      box-shadow: var(--shadow-md);
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .fc-bottom {
+      left: -20px;
+      bottom: 22px;
+    }
+    .fc-top {
+      right: -12px;
+      top: 22px;
+    }
+    .fc-icon {
+      width: 40px;
+      height: 40px;
+      border-radius: 12px;
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+    }
+    .fc-icon.red { background: var(--red-50); color: var(--red-600); }
+    .fc-icon.teal { background: var(--teal-50); color: var(--teal-600); }
+    .fc-title {
+      font-size: 0.88rem;
+      font-weight: 800;
+      color: var(--navy-900);
+      line-height: 1.2;
+    }
+    .fc-sub {
+      font-size: 0.75rem;
+      color: var(--text-muted);
+      font-weight: 600;
+    }
+
+    /* Trust Strip */
+    .trust-strip {
+      margin-top: -26px;
+      position: relative;
+      z-index: 5;
+    }
+    .trust-grid {
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: 22px;
+      box-shadow: var(--shadow-md);
+      padding: 20px 26px;
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 18px;
+    }
+    .trust-item {
+      display: flex;
+      align-items: center;
+      gap: 13px;
+    }
+    .trust-item:not(:last-child) {
+      border-right: 1px solid var(--border);
+      padding-right: 14px;
+    }
+    .trust-ico {
+      width: 44px;
+      height: 44px;
+      border-radius: 13px;
+      background: var(--sky-50);
+      color: var(--navy-900);
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+    }
+    .trust-item strong {
+      display: block;
+      font-size: 0.92rem;
+      color: var(--navy-900);
+      line-height: 1.25;
+    }
+    .trust-item span {
+      font-size: 0.78rem;
+      color: var(--text-muted);
+      font-weight: 500;
+    }
+
+    /* About */
+    .about-grid {
+      display: grid;
+      grid-template-columns: 0.95fr 1.05fr;
+      gap: 52px;
+      align-items: center;
+    }
+    .about-photo {
+      border-radius: 26px;
+      overflow: hidden;
+      box-shadow: var(--shadow-md);
+      border: 5px solid #fff;
+      aspect-ratio: 16 / 11;
+    }
+    .about-photo img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+    .about-copy p {
+      color: var(--text-muted);
+      font-size: 1rem;
+      margin: 0 0 16px;
+    }
+    .note-box {
+      margin-top: 20px;
+      background: var(--sky-50);
+      border-left: 4px solid var(--teal-600);
+      padding: 14px 16px;
+      border-radius: 0 14px 14px 0;
+      font-size: 0.87rem;
+      color: var(--navy-900);
+      font-weight: 500;
+    }
+    .about-stats {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+      margin-top: 24px;
+    }
+    .stat-box {
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 16px;
+    }
+    .stat-box strong {
+      display: block;
+      font-size: 1.45rem;
+      font-weight: 800;
+      color: var(--navy-900);
+      line-height: 1.1;
+    }
+    .stat-box span {
+      font-size: 0.78rem;
+      color: var(--text-muted);
+      font-weight: 600;
+    }
+
+    /* Services */
+    .dept-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+    .dept-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+    }
+    .dept-card:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-md);
+      border-color: rgba(13, 148, 136, 0.35);
+    }
+    .dept-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    .dept-ico {
+      width: 48px;
+      height: 48px;
+      border-radius: 14px;
+      background: var(--teal-50);
+      color: var(--teal-600);
+      display: grid;
+      place-items: center;
+    }
+    .dept-ico.emergency {
+      background: var(--red-50);
+      color: var(--red-600);
+    }
+    .dept-badge {
+      font-size: 0.72rem;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: var(--sky-50);
+      color: var(--navy-900);
+    }
+    .dept-badge.urgent {
+      background: var(--red-50);
+      color: var(--red-600);
+    }
+    .dept-card h3 {
+      margin: 0;
+      font-size: 1.08rem;
+      color: var(--navy-900);
+      font-weight: 800;
+      line-height: 1.28;
+    }
+    .dept-card p {
+      margin: 0;
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      flex: 1;
+    }
+    .dept-actions {
+      display: flex;
+      gap: 8px;
+      padding-top: 8px;
+      border-top: 1px solid var(--sky-50);
+    }
+    .dept-actions button {
+      flex: 1;
+      padding: 8px 10px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: #fff;
+      color: var(--navy-900);
+      font-size: 0.8rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: background 0.16s, color 0.16s, border-color 0.16s;
+    }
+    .dept-actions button:hover {
+      background: var(--sky-50);
+      border-color: var(--teal-600);
+    }
+    .dept-actions button.ask-ai-chip {
+      background: var(--teal-50);
+      border-color: var(--teal-100);
+      color: #0f766e;
+    }
+
+    /* Ayushman Banner */
+    .ayushman-card {
+      background: linear-gradient(135deg, var(--navy-950) 0%, #0a465f 65%, #0f766e 100%);
+      color: #fff;
+      border-radius: 28px;
+      padding: 46px;
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 40px;
+      align-items: center;
+      box-shadow: var(--shadow-lg);
+      position: relative;
+      overflow: hidden;
+    }
+    .ayushman-card::after {
+      content: "";
+      position: absolute;
+      width: 280px;
+      height: 280px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(20, 184, 166, 0.25), transparent 70%);
+      right: -80px;
+      top: -80px;
+      pointer-events: none;
+    }
+    .ay-eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(255, 255, 255, 0.12);
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      padding: 5px 13px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      margin-bottom: 16px;
+    }
+    .ayushman-card h2 {
+      margin: 0 0 14px;
+      font-size: clamp(1.7rem, 3vw, 2.3rem);
+      line-height: 1.16;
+    }
+    .ayushman-card p {
+      color: #d6edf4;
+      margin: 0 0 24px;
+      font-size: 0.99rem;
+    }
+    .ay-docs-box {
+      background: rgba(255, 255, 255, 0.1);
+      backdrop-filter: blur(10px);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      border-radius: 20px;
+      padding: 24px;
+      position: relative;
+      z-index: 1;
+    }
+    .ay-docs-box h4 {
+      margin: 0 0 14px;
+      font-size: 0.95rem;
+      color: #fff;
+    }
+    .ay-docs-box ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 11px;
+      font-size: 0.9rem;
+      color: #e9f6fa;
+    }
+    .ay-docs-box li {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .check-dot {
+      width: 22px;
+      height: 22px;
+      border-radius: 999px;
+      background: rgba(34, 197, 94, 0.24);
+      color: #86efac;
+      display: grid;
+      place-items: center;
+      font-size: 0.75rem;
+      flex-shrink: 0;
+      font-weight: 800;
+    }
+
+    /* Facilities */
+    .fac-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+    .fac-card {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 24px;
+    }
+    .fac-ico {
+      width: 44px;
+      height: 44px;
+      border-radius: 13px;
+      background: #fff;
+      border: 1px solid var(--border);
+      color: var(--navy-900);
+      display: grid;
+      place-items: center;
+      margin-bottom: 14px;
+    }
+    .fac-card h4 {
+      margin: 0 0 7px;
+      font-size: 1rem;
+      color: var(--navy-900);
+    }
+    .fac-card p {
+      margin: 0;
+      font-size: 0.89rem;
+      color: var(--text-muted);
+    }
+
+    /* Reviews */
+    .reviews-top {
+      display: grid;
+      grid-template-columns: 320px 1fr;
+      gap: 32px;
+      align-items: start;
+    }
+    .rating-summary {
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: 22px;
+      padding: 26px;
+      box-shadow: var(--shadow-sm);
+    }
+    .big-score {
+      font-size: 3.2rem;
+      font-weight: 800;
+      line-height: 1;
+      color: var(--navy-900);
+    }
+    .bar-row {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 0.82rem;
+      color: var(--text-muted);
+      margin-top: 8px;
+      font-weight: 600;
+    }
+    .bar-track {
+      flex: 1;
+      height: 8px;
+      border-radius: 999px;
+      background: var(--sky-50);
+      overflow: hidden;
+    }
+    .bar-fill {
+      height: 100%;
+      background: var(--amber-500);
+      border-radius: 999px;
+    }
+    .review-cards {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 16px;
+    }
+    .review-card {
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .review-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+    .review-author {
+      font-weight: 800;
+      font-size: 0.92rem;
+      color: var(--navy-900);
+    }
+    .review-card p {
+      margin: 0;
+      font-size: 0.9rem;
+      color: var(--text-muted);
+    }
+
+    /* Contact & Live Message */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 32px;
+      align-items: stretch;
+    }
+    .contact-info-card,
+    .message-form-card {
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      padding: 30px;
+      box-shadow: var(--shadow-sm);
+    }
+    .info-list {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      margin-bottom: 22px;
+    }
+    .info-row {
+      display: flex;
+      gap: 13px;
+      align-items: flex-start;
+    }
+    .info-ico {
+      width: 40px;
+      height: 40px;
+      border-radius: 12px;
+      background: var(--teal-50);
+      color: var(--teal-600);
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+    }
+    .info-row strong {
+      display: block;
+      font-size: 0.9rem;
+      color: var(--navy-900);
+    }
+    .info-row span, .info-row a {
+      font-size: 0.89rem;
+      color: var(--text-muted);
+    }
+    .map-frame {
+      width: 100%;
+      height: 235px;
+      border: 0;
+      border-radius: 16px;
+      background: var(--sky-50);
+    }
+    .form-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+    }
+    .form-grid .full {
+      grid-column: 1 / -1;
+    }
+    .live-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 0.74rem;
+      font-weight: 700;
+      color: #0f766e;
+      background: var(--teal-50);
+      border: 1px solid var(--teal-100);
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+    }
+
+    /* Emergency Strip */
+    .emerg-strip {
+      background: linear-gradient(135deg, #991b1b 0%, #dc2626 55%, #b91c1c 100%);
+      color: #fff;
+      padding: 52px 0;
+    }
+    .emerg-inner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+    }
+    .emerg-inner h2 {
+      margin: 6px 0 8px;
+      font-size: clamp(1.5rem, 3vw, 2.2rem);
+      line-height: 1.15;
+    }
+    .emerg-inner p {
+      margin: 0;
+      color: #fee2e2;
+      max-width: 610px;
+    }
+
+    /* Floating Action Dock (Clean: only WhatsApp + AI Assistant!) */
+    .fab-dock {
+      position: fixed;
+      right: 20px;
+      bottom: 20px;
+      z-index: 120;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-end;
+      gap: 12px;
+    }
+    .fab-wa {
+      width: 56px;
+      height: 56px;
+      border-radius: 999px;
+      background: var(--green-wa);
+      color: #fff;
+      display: grid;
+      place-items: center;
+      box-shadow: 0 10px 26px rgba(22, 163, 74, 0.4);
+      transition: transform 0.2s;
+    }
+    .fab-wa:hover {
+      transform: scale(1.07);
+    }
+    .fab-ai {
+      position: relative;
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      border: none;
+      border-radius: 999px;
+      padding: 13px 20px;
+      background: linear-gradient(135deg, var(--navy-900) 0%, var(--teal-600) 100%);
+      color: #fff;
+      font-size: 0.92rem;
+      font-weight: 800;
+      cursor: pointer;
+      box-shadow: 0 14px 32px rgba(6, 48, 66, 0.36);
+      transition: transform 0.2s;
+    }
+    .fab-ai:hover {
+      transform: translateY(-2px);
+    }
+    .fab-unread {
+      position: absolute;
+      top: -5px;
+      right: -4px;
+      min-width: 22px;
+      height: 22px;
+      padding: 0 6px;
+      border-radius: 999px;
+      background: var(--red-600);
+      color: #fff;
+      font-size: 0.72rem;
+      font-weight: 800;
+      display: none;
+      place-items: center;
+      border: 2px solid #fff;
+    }
+    .fab-unread.show { display: grid; }
+
+    /* Assistant & Live Chat Drawer */
+    .assistant-panel {
+      position: fixed;
+      right: 20px;
+      bottom: 92px;
+      width: min(410px, calc(100vw - 24px));
+      height: min(610px, calc(100vh - 120px));
+      background: #fff;
+      border-radius: 24px;
+      border: 1px solid var(--border);
+      box-shadow: 0 28px 80px rgba(6, 48, 66, 0.28);
+      z-index: 150;
+      display: none;
+      flex-direction: column;
+      overflow: hidden;
+      animation: popUp 0.22s ease;
+    }
+    .assistant-panel.open {
+      display: flex;
+    }
+    @keyframes popUp {
+      from { opacity: 0; transform: translateY(16px) scale(0.97); }
+      to { opacity: 1; transform: translateY(0) scale(1); }
+    }
+    .ap-header {
+      background: linear-gradient(135deg, var(--navy-950) 0%, var(--navy-800) 100%);
+      color: #fff;
+      padding: 15px 18px 12px;
+    }
+    .ap-head-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 12px;
+    }
+    .ap-title {
+      font-weight: 800;
+      font-size: 0.98rem;
+      line-height: 1.2;
+    }
+    .ap-sub {
+      font-size: 0.74rem;
+      color: #9dd4e2;
+      font-weight: 500;
+    }
+    .ap-close {
+      width: 32px;
+      height: 32px;
+      border-radius: 999px;
+      border: none;
+      background: rgba(255, 255, 255, 0.14);
+      color: #fff;
+      font-size: 1.1rem;
+      cursor: pointer;
+    }
+    .ap-tabs {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 6px;
+      background: rgba(255, 255, 255, 0.1);
+      padding: 4px;
+      border-radius: 12px;
+    }
+    .ap-tab {
+      border: none;
+      background: transparent;
+      color: #cce5ee;
+      font-size: 0.82rem;
+      font-weight: 700;
+      padding: 7px 10px;
+      border-radius: 9px;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+    }
+    .ap-tab.active {
+      background: #fff;
+      color: var(--navy-900);
+    }
+    .ap-tab .tab-dot {
+      background: var(--red-600);
+      color: #fff;
+      font-size: 0.68rem;
+      padding: 1px 6px;
+      border-radius: 999px;
+      display: none;
+    }
+    .ap-tab .tab-dot.show { display: inline-block; }
+
+    .ap-pane {
+      display: none;
+      flex: 1;
+      flex-direction: column;
+      min-height: 0;
+    }
+    .ap-pane.active {
+      display: flex;
+    }
+    .ap-messages {
+      flex: 1;
+      overflow-y: auto;
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      background: #f5f9fa;
+    }
+    .bubble {
+      max-width: 88%;
+      padding: 11px 14px;
+      border-radius: 16px;
+      font-size: 0.88rem;
+      line-height: 1.5;
+      word-wrap: break-word;
+    }
+    .bubble.bot, .bubble.admin {
+      align-self: flex-start;
+      background: #fff;
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-bottom-left-radius: 4px;
+    }
+    .bubble.user, .bubble.patient {
+      align-self: flex-end;
+      background: var(--navy-900);
+      color: #fff;
+      border-bottom-right-radius: 4px;
+    }
+    .bubble code {
+      background: rgba(13, 148, 136, 0.12);
+      padding: 1px 6px;
+      border-radius: 6px;
+      font-size: 0.82rem;
+    }
+    .bubble-time {
+      display: block;
+      font-size: 0.69rem;
+      opacity: 0.65;
+      margin-top: 5px;
+    }
+    .bubble-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-top: 10px;
+    }
+    .b-act {
+      font-size: 0.76rem;
+      font-weight: 700;
+      padding: 6px 10px;
+      border-radius: 9px;
+      border: 1px solid var(--border);
+      background: var(--sky-50);
+      color: var(--navy-900);
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+    }
+    .b-act.whatsapp { background: #dcfce7; border-color: #86efac; color: #166534; }
+    .b-act.danger { background: #fee2e2; border-color: #fca5a5; color: #991b1b; }
+    .b-act.primary { background: var(--navy-900); border-color: var(--navy-900); color: #fff; }
+
+    .prompt-strip {
+      display: flex;
+      gap: 6px;
+      overflow-x: auto;
+      padding: 9px 12px;
+      background: #fff;
+      border-top: 1px solid var(--border);
+      scrollbar-width: none;
+    }
+    .prompt-strip::-webkit-scrollbar { display: none; }
+    .prompt-chip {
+      flex-shrink: 0;
+      border: 1px solid var(--teal-100);
+      background: var(--teal-50);
+      color: #0f766e;
+      font-size: 0.75rem;
+      font-weight: 700;
+      padding: 6px 11px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: background 0.15s;
+    }
+    .prompt-chip:hover {
+      background: var(--teal-100);
+    }
+
+    .ap-input-bar {
+      display: flex;
+      gap: 8px;
+      padding: 11px 12px;
+      background: #fff;
+      border-top: 1px solid var(--border);
+      align-items: center;
+    }
+    .ap-input-bar input {
+      flex: 1;
+      border: 1.5px solid var(--border);
+      border-radius: 999px;
+      padding: 10px 15px;
+      font-size: 0.88rem;
+      outline: none;
+    }
+    .ap-input-bar input:focus {
+      border-color: var(--teal-600);
+    }
+    .ap-send {
+      width: 40px;
+      height: 40px;
+      border-radius: 999px;
+      border: none;
+      background: var(--teal-600);
+      color: #fff;
+      display: grid;
+      place-items: center;
+      cursor: pointer;
+      flex-shrink: 0;
+    }
+    .live-intro-box {
+      padding: 18px;
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .live-intro-box h4 {
+      margin: 0;
+      font-size: 0.96rem;
+      color: var(--navy-900);
+    }
+    .live-intro-box p {
+      margin: 0;
+      font-size: 0.82rem;
+      color: var(--text-muted);
+    }
+
+    @media (max-width: 1024px) {
+      .hero-grid,
+      .about-grid,
+      .ayushman-card,
+      .contact-grid,
+      .reviews-top {
+        grid-template-columns: 1fr;
+      }
+      .dept-grid,
+      .fac-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .fc-bottom { left: 14px; }
+      .fc-top { right: 14px; }
+      .trust-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .trust-item:nth-child(2) { border-right: none; }
+    }
+    @media (max-width: 640px) {
+      .dept-grid,
+      .fac-grid,
+      .review-cards,
+      .trust-grid,
+      .form-grid,
+      .about-stats {
+        grid-template-columns: 1fr;
+      }
+      .trust-item:not(:last-child) {
+        border-right: none;
+        border-bottom: 1px solid var(--border);
+        padding-bottom: 12px;
+      }
+      .ayushman-card {
+        padding: 28px 22px;
+      }
+      .floating-card {
+        display: none;
+      }
+      .assistant-panel {
+        right: 12px;
+        bottom: 84px;
+        width: calc(100vw - 24px);
+      }
+      .fab-dock {
+        right: 14px;
+        bottom: 14px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- Live Editable Notice Strip -->
+  <div class="notice-bar" id="noticeBar">
+    <span class="notice-dot"></span>
+    <span id="noticeText">24×7 Emergency & Ambulance Support Active • Ayushman Bharat PM-JAY Empanelled Hospital</span>
+  </div>
+
+  <!-- Sticky Navigation -->
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand">
+        <div class="brand-mark" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round">
+            <path d="M12 5v14M5 12h14"/>
+          </svg>
+        </div>
+        <div>
+          <div class="brand-title" id="brandName">Al-Rahman Hospital</div>
+          <div class="brand-sub">Civil Lines, Balrampur • 24×7</div>
+        </div>
+      </a>
+
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="#about" data-i18n="navAbout">About</a>
+        <a href="#services" data-i18n="navServices">Services</a>
+        <a href="#ayushman" data-i18n="navAyushman">Ayushman</a>
+        <a href="#reviews" data-i18n="navReviews">Reviews</a>
+        <a href="#contact" data-i18n="navContact">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <div class="lang-toggle" role="group" aria-label="Language switch">
+          <button type="button" id="langEn" class="active">EN</button>
+          <button type="button" id="langHi">हिं</button>
+        </div>
+        <a href="https://coderanand936941.github.io/al-rahman-hospital-balrampur-admin/" target="_blank" rel="noopener" class="btn btn-ghost btn-sm nav-admin-btn" data-i18n="navAdmin">Admin</a>
+        <a href="emergency.html" class="btn btn-emergency btn-emergency-pulse btn-sm btn-nav-emerg">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M10.29 3.86 1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0Z"/><path d="M12 9v4M12 17h.01"/></svg>
+          <span class="emerg-label" data-i18n="navEmergency">Emergency</span>
+        </a>
+        <button type="button" class="menu-toggle" id="menuToggle" aria-label="Open menu">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer -->
+  <div class="mobile-drawer" id="mobileDrawer">
+    <a href="#about" data-i18n="navAbout">About</a>
+    <a href="#services" data-i18n="navServices">Services</a>
+    <a href="#ayushman" data-i18n="navAyushman">Ayushman</a>
+    <a href="#reviews" data-i18n="navReviews">Reviews</a>
+    <a href="#contact" data-i18n="navContact">Contact</a>
+    <a href="https://coderanand936941.github.io/al-rahman-hospital-balrampur-admin/" target="_blank" rel="noopener" data-i18n="navAdmin">Admin Portal</a>
+    <a href="emergency.html" style="color: var(--red-600);">🚨 Emergency / Ambulance</a>
+  </div>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <div class="hero-pill">
+          <span class="notice-dot"></span>
+          <span data-i18n="heroBadge">Open 24×7 • Ayushman Bharat PM-JAY Empanelled</span>
+        </div>
+        <h1 class="hero-title">
+          <span style="color: var(--navy-950);" data-i18n="heroTitle1">Compassionate Care.</span><br />
+          <span data-i18n="heroTitle2">24×7 Readiness.</span>
+        </h1>
+        <p class="hero-desc" data-i18n="heroSubtitle">
+          Al-Rahman Hospital delivers trusted multi-specialty healthcare in the heart of Balrampur — featuring specialist ENT & Eye care, surgeries, diagnostics, and rapid emergency response.
+        </p>
+
+        <div class="hero-ctas">
+          <button type="button" class="btn btn-primary btn-lg" id="heroChatBtn">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+            <span data-i18n="heroCtaChat">Message Hospital</span>
+          </button>
+          <a href="emergency.html" class="btn btn-emergency btn-lg">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M10.29 3.86 1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0Z"/><path d="M12 9v4M12 17h.01"/></svg>
+            <span data-i18n="heroCtaEmergency">Emergency Ambulance</span>
+          </a>
+          <a href="#" class="btn btn-whatsapp btn-lg" id="heroWaBtn" target="_blank" rel="noopener">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.14 1.6 5.95L0 24l6.33-1.66a11.87 11.87 0 0 0 5.73 1.46h.01c6.55 0 11.9-5.34 11.9-11.9 0-3.18-1.24-6.17-3.45-8.42ZM12.07 21.8a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.75.98 1-3.66-.23-.37a9.86 9.86 0 0 1-1.52-5.26c0-5.45 4.44-9.89 9.9-9.89a9.83 9.83 0 0 1 7 2.9 9.82 9.82 0 0 1 2.9 7c0 5.45-4.44 9.89-9.9 9.89Zm5.43-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.4-1.48-.88-.79-1.48-1.76-1.66-2.06-.17-.3-.02-.46.13-.6.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.08c.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.69.62.71.23 1.36.2 1.87.12.57-.08 1.76-.72 2.01-1.42.25-.7.25-1.29.17-1.42-.07-.12-.27-.2-.57-.35Z"/></svg>
+            <span data-i18n="heroCtaWhatsapp">WhatsApp Us</span>
+          </a>
+        </div>
+
+        <div class="hero-meta">
+          <div class="rating-chip">
+            <span class="star-gold">★</span>
+            <span>4.6 / 5</span>
+            <span style="color: var(--text-muted); font-weight: 500;">(43 <span data-i18n="reviewsWord">reviews</span>)</span>
+          </div>
+          <span>📍 Civil Lines, Bus Station Rd, Balrampur</span>
+          <a href="tel:918318675558" id="heroPhoneLink" style="color: var(--navy-900); font-weight: 800;">📞 +91 83186 75558</a>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="hero-img-wrap">
+          <img src="assets/hospital-hero.jpg" alt="Al-Rahman Hospital modern blue-glass facade in Balrampur" />
+        </div>
+        <div class="floating-card fc-top">
+          <div class="fc-icon teal">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
+          </div>
+          <div>
+            <div class="fc-title">Ayushman PM-JAY</div>
+            <div class="fc-sub">Cashless Eligible Care</div>
+          </div>
+        </div>
+        <div class="floating-card fc-bottom">
+          <div class="fc-icon red">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+          </div>
+          <div>
+            <div class="fc-title">Open 24×7</div>
+            <div class="fc-sub">Emergency & Reception</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Quick Trust Strip -->
+  <div class="trust-strip">
+    <div class="container">
+      <div class="trust-grid">
+        <div class="trust-item">
+          <div class="trust-ico" style="color: var(--red-600); background: var(--red-50);">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+          </div>
+          <div><strong data-i18n="trust24Title">24×7 Emergency</strong><span data-i18n="trust24Sub">Always open</span></div>
+        </div>
+        <div class="trust-item">
+          <div class="trust-ico" style="color: var(--teal-600); background: var(--teal-50);">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          </div>
+          <div><strong data-i18n="trustAyTitle">Ayushman PM-JAY</strong><span data-i18n="trustAySub">Cashless eligible</span></div>
+        </div>
+        <div class="trust-item">
+          <div class="trust-ico">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="5" r="2"/><path d="M9 12h6l2 7M12 12v4M8 21a4 4 0 1 1 6-3.4"/></svg>
+          </div>
+          <div><strong data-i18n="trustWheelTitle">Accessible</strong><span data-i18n="trustWheelSub">Ramp & parking</span></div>
+        </div>
+        <div class="trust-item">
+          <div class="trust-ico">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg>
+          </div>
+          <div><strong data-i18n="trustPayTitle">Easy Payments</strong><span data-i18n="trustPaySub">Card & NFC accepted</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- About Section -->
+  <section class="section" id="about">
+    <div class="container about-grid">
+      <div class="about-photo">
+        <img src="assets/hospital-interior.jpg" alt="Clean modern interior corridor and reception waiting lounge" />
+      </div>
+      <div class="about-copy">
+        <span class="eyebrow" data-i18n="aboutEyebrow">About Al-Rahman Hospital</span>
+        <h2 class="section-title" data-i18n="aboutTitle">Clean, calm & patient-first healthcare in Balrampur</h2>
+        <p data-i18n="aboutP1">
+          Located in Mohalla Chikni near Civil Lines and Bus Station Road, Al-Rahman Hospital serves families across Balrampur district with round-the-clock emergency care, specialist consultations, surgical procedures, and modern diagnostic support.
+        </p>
+        <p data-i18n="aboutP2">
+          Patients consistently highlight our strong ENT care, cleanliness, calm less-crowded atmosphere, wheelchair-accessible premises, and empanelment under the Ayushman Bharat PM-JAY scheme.
+        </p>
+        <div class="about-stats">
+          <div class="stat-box"><strong>24×7</strong><span>Emergency & Care</span></div>
+          <div class="stat-box"><strong>4.6 ★</strong><span>43 Google Reviews</span></div>
+          <div class="stat-box"><strong>9+</strong><span>Clinical Units</span></div>
+        </div>
+        <div class="note-box" data-i18n="aboutTransparencyNote">
+          Note: Visiting specialist schedules and doctor qualifications are maintained directly at hospital reception. Call or message us live before traveling for a specific specialist.
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Departments & Services -->
+  <section class="section section-alt" id="services">
+    <div class="container">
+      <div class="section-head center">
+        <span class="eyebrow" data-i18n="servicesEyebrow">Departments & Care</span>
+        <h2 class="section-title" data-i18n="servicesTitle">Specialties designed around your family</h2>
+        <p class="section-sub" data-i18n="servicesSubtitle">From routine consultations and diagnostics to specialized ENT, Eye, and surgical care.</p>
+      </div>
+      <div class="dept-grid" id="deptGrid"></div>
+    </div>
+  </section>
+
+  <!-- Ayushman Bharat Highlight -->
+  <section class="section" id="ayushman">
+    <div class="container">
+      <div class="ayushman-card">
+        <div style="position: relative; z-index: 1;">
+          <div class="ay-eyebrow">🛡️ <span data-i18n="ayEyebrow">Government Health Scheme</span></div>
+          <h2 data-i18n="ayTitle">Ayushman Bharat PM-JAY Empanelled</h2>
+          <p data-i18n="ayDesc">
+            Eligible families can avail cashless or subsidized treatments for covered medical & surgical procedures — including qualifying Eye and surgical care. Check your eligibility before admission.
+          </p>
+          <div style="display: flex; flex-wrap: wrap; gap: 12px;">
+            <a href="#" id="ayWaBtn" target="_blank" rel="noopener" class="btn btn-whatsapp btn-lg" data-i18n="ayBtnCheck">Check Eligibility on WhatsApp</a>
+            <button type="button" class="btn btn-outline-light btn-lg" id="ayAiBtn" data-i18n="ayBtnAi">Ask AI About Ayushman</button>
+          </div>
+        </div>
+        <div class="ay-docs-box">
+          <h4 data-i18n="ayDocsTitle">What to bring with you</h4>
+          <ul id="ayDocsList"></ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Facilities -->
+  <section class="section section-alt" id="facilities">
+    <div class="container">
+      <div class="section-head center">
+        <span class="eyebrow" data-i18n="facEyebrow">Facilities & Access</span>
+        <h2 class="section-title" data-i18n="facTitle">Built for comfort, dignity & speed</h2>
+      </div>
+      <div class="fac-grid" id="facGrid"></div>
+    </div>
+  </section>
+
+  <!-- Reviews -->
+  <section class="section" id="reviews">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow" data-i18n="revEyebrow">Patient Feedback</span>
+        <h2 class="section-title" data-i18n="revTitle">Rated 4.6 ★ on Google</h2>
+        <p class="section-sub" data-i18n="revSub">Based on 43 verified public Google reviews from patients and families across Balrampur.</p>
+      </div>
+      <div class="reviews-top">
+        <div class="rating-summary">
+          <div class="big-score">4.6</div>
+          <div style="color: var(--amber-500); font-size: 1.2rem; letter-spacing: 2px; margin: 6px 0;">★★★★★</div>
+          <div style="font-size: 0.85rem; color: var(--text-muted); margin-bottom: 16px;">43 Google reviews</div>
+          <div id="ratingBars"></div>
+          <a href="https://share.google/mMInx0oTawfV3fe2u" target="_blank" rel="noopener" class="btn btn-ghost btn-sm" style="width: 100%; margin-top: 18px;" data-i18n="revReadGoogle">View on Google Maps</a>
+        </div>
+        <div class="review-cards" id="reviewCards"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact, Map & Live Message to Admin -->
+  <section class="section section-alt" id="contact">
+    <div class="container">
+      <div class="section-head center">
+        <span class="eyebrow" data-i18n="contactEyebrow">Visit or Message Us</span>
+        <h2 class="section-title" data-i18n="contactTitle">We're here 24 hours a day</h2>
+        <p class="section-sub" data-i18n="contactSub">Send a message directly to our hospital admin desk and receive a live chat reply right here on this page.</p>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-info-card">
+          <div class="info-list">
+            <div class="info-row">
+              <div class="info-ico">📍</div>
+              <div>
+                <strong>Address & Landmark</strong>
+                <span id="contactAddr">Near Civil Lines, Bus Station Rd, Mohalla Chikni, Balrampur, Uttar Pradesh 271201</span><br/>
+                <span style="font-size: 0.8rem;">Plus Code: <code>C5HF+H3 Balrampur</code> • Near Kali Mata Mandir</span>
+              </div>
+            </div>
+            <div class="info-row">
+              <div class="info-ico">📞</div>
+              <div>
+                <strong>24×7 Phone Numbers</strong>
+                <span id="contactPhones">+91 83186 75558 • +91 92191 52455 • +91 96281 31935</span>
+              </div>
+            </div>
+            <div class="info-row">
+              <div class="info-ico">🕒</div>
+              <div>
+                <strong>Opening Hours</strong>
+                <span>Open 24 Hours (Monday – Sunday)</span><br/>
+                <span style="font-size: 0.8rem;">General OPD typically 10:00 AM – 10:00 PM</span>
+              </div>
+            </div>
+          </div>
+          <iframe
+            class="map-frame"
+            loading="lazy"
+            title="Al-Rahman Hospital Balrampur Map"
+            referrerpolicy="no-referrer-when-downgrade"
+            src="https://maps.google.com/maps?q=27.4289887,82.1726925&z=16&output=embed">
+          </iframe>
+        </div>
+
+        <div class="message-form-card">
+          <div class="live-badge"><span class="notice-dot"></span> Connected Live to Hospital Admin Inbox</div>
+          <h3 style="margin: 0 0 6px; color: var(--navy-900); font-size: 1.32rem;" data-i18n="msgFormTitle">Send a Live Message to Admin</h3>
+          <p style="margin: 0 0 20px; font-size: 0.9rem; color: var(--text-muted);" data-i18n="msgFormSub">Your message appears immediately in the Hospital Admin Inbox with real-time reply chat.</p>
+
+          <form id="contactForm" class="form-grid">
+            <div class="field">
+              <label for="cName" data-i18n="labelName">Full Name</label>
+              <input id="cName" type="text" required placeholder="e.g. Mohd. Imran" />
+            </div>
+            <div class="field">
+              <label for="cPhone" data-i18n="labelPhone">Mobile Number</label>
+              <input id="cPhone" type="tel" required placeholder="10-digit mobile number" />
+            </div>
+            <div class="field full">
+              <label for="cTopic" data-i18n="labelTopic">Department / Topic</label>
+              <select id="cTopic">
+                <option value="General Inquiry">General Inquiry / Appointment</option>
+                <option value="ENT Care (Ear, Nose & Throat)">ENT Care (Ear, Nose & Throat)</option>
+                <option value="Eye Care / Cataract">Eye Care / Cataract</option>
+                <option value="Ayushman Bharat PM-JAY">Ayushman Bharat PM-JAY</option>
+                <option value="Gynecology & Women's Health">Gynecology & Women's Health</option>
+                <option value="General & Laparoscopic Surgery">General & Laparoscopic Surgery</option>
+                <option value="General Physician / Diagnostics">General Physician / Diagnostics</option>
+                <option value="Neurology / Oncology">Neurology / Oncology Guidance</option>
+              </select>
+            </div>
+            <div class="field full">
+              <label for="cMsg" data-i18n="labelMessage">Your Message</label>
+              <textarea id="cMsg" required placeholder="Write your question, doctor timing request, or Ayushman query..."></textarea>
+            </div>
+            <div class="full" style="display: flex; flex-wrap: wrap; gap: 10px;">
+              <button type="submit" class="btn btn-primary" style="flex: 1;" data-i18n="sendLiveBtn">Send Message to Hospital</button>
+              <button type="button" class="btn btn-ghost" id="openLiveChatFromForm" data-i18n="openLiveChatBtn">Open Live Chat</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Emergency Banner -->
+  <section class="emerg-strip">
+    <div class="container emerg-inner">
+      <div>
+        <div style="font-size: 0.78rem; font-weight: 800; letter-spacing: 0.1em; color: #fecaca;" data-i18n="emergBannerTag">24×7 URGENT RESPONSE</div>
+        <h2 data-i18n="emergBannerTitle">Need an Ambulance or Immediate Medical Help?</h2>
+        <p data-i18n="emergBannerSub">Submit your location & emergency details for instant hospital alert + direct Manager WhatsApp notification.</p>
+      </div>
+      <div style="display: flex; flex-wrap: wrap; gap: 12px;">
+        <a href="emergency.html" class="btn btn-lg" style="background: #fff; color: var(--red-700);">
+          🚨 <span data-i18n="emergBannerBtn">Request Ambulance Now</span>
+        </a>
+        <a href="tel:918318675558" id="stripCallBtn" class="btn btn-outline-light btn-lg">
+          📞 <span data-i18n="emergBannerCall">Call Emergency</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div style="display: flex; align-items: center; gap: 12px; margin-bottom: 14px;">
+            <div class="brand-mark" style="width: 38px; height: 38px; font-size: 1rem;">+</div>
+            <strong style="color: #fff; font-size: 1.08rem;">Al-Rahman Hospital</strong>
+          </div>
+          <p style="font-size: 0.88rem; margin: 0; max-width: 320px; color: #9fc2cf;">
+            Trusted 24×7 multi-specialty hospital in Balrampur, Uttar Pradesh. Ayushman Bharat PM-JAY empanelled.
+          </p>
+        </div>
+        <div>
+          <h4>Pages</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Main Website</a></li>
+            <li><a href="emergency.html">Emergency & Ambulance</a></li>
+            <li><a href="https://coderanand936941.github.io/al-rahman-hospital-balrampur-admin/" target="_blank" rel="noopener">Admin Live Chat Portal</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Specialties</h4>
+          <ul class="footer-links">
+            <li><a href="#services">ENT (Ear, Nose & Throat)</a></li>
+            <li><a href="#services">Eye Care & Cataract</a></li>
+            <li><a href="#services">General & Laparoscopic Surgery</a></li>
+            <li><a href="#ayushman">Ayushman Bharat PM-JAY</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Contact</h4>
+          <ul class="footer-links">
+            <li>Civil Lines, Bus Station Rd, Balrampur 271201</li>
+            <li><a href="tel:918318675558" id="footerPhone">📞 +91 83186 75558</a></li>
+            <li><a href="https://share.google/mMInx0oTawfV3fe2u" target="_blank" rel="noopener">Google Profile (4.6★)</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 Al-Rahman Hospital, Balrampur (UP). All rights reserved.</span>
+        <span>Zero-API Live Website • AI Assistant + Real-Time Admin Chat + Emergency WhatsApp Alert</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Action Dock (WhatsApp + AI Assistant) -->
+  <div class="fab-dock">
+    <a href="#" id="fabWa" class="fab-wa" target="_blank" rel="noopener" aria-label="Chat on WhatsApp" title="WhatsApp Hospital">
+      <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor"><path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.14 1.6 5.95L0 24l6.33-1.66a11.87 11.87 0 0 0 5.73 1.46h.01c6.55 0 11.9-5.34 11.9-11.9 0-3.18-1.24-6.17-3.45-8.42ZM12.07 21.8a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.75.98 1-3.66-.23-.37a9.86 9.86 0 0 1-1.52-5.26c0-5.45 4.44-9.89 9.9-9.89a9.83 9.83 0 0 1 7 2.9 9.82 9.82 0 0 1 2.9 7c0 5.45-4.44 9.89-9.9 9.89Zm5.43-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.4-1.48-.88-.79-1.48-1.76-1.66-2.06-.17-.3-.02-.46.13-.6.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.08c.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.69.62.71.23 1.36.2 1.87.12.57-.08 1.76-.72 2.01-1.42.25-.7.25-1.29.17-1.42-.07-.12-.27-.2-.57-.35Z"/></svg>
+    </a>
+    <button type="button" class="fab-ai" id="fabAi" aria-label="Open Hospital AI Assistant">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3-1.9 5.8a2 2 0 0 1-1.3 1.3L3 12l5.8 1.9a2 2 0 0 1 1.3 1.3L12 21l1.9-5.8a2 2 0 0 1 1.3-1.3L21 12l-5.8-1.9a2 2 0 0 1-1.3-1.3Z"/></svg>
+      <span data-i18n="aiFabLabel">Ask Hospital AI</span>
+      <span class="fab-unread" id="fabUnreadBadge">0</span>
+    </button>
+  </div>
+
+  <!-- Slide-Up Dual Drawer: AI Assistant + Live Admin Chat -->
+  <aside class="assistant-panel" id="assistantPanel" aria-label="Hospital AI and Live Chat">
+    <div class="ap-header">
+      <div class="ap-head-top">
+        <div>
+          <div class="ap-title" data-i18n="aiHeaderTitle">Al-Rahman AI Assistant</div>
+          <div class="ap-sub" data-i18n="aiHeaderSub">Instant answers • No API • 100% Hospital Info</div>
+        </div>
+        <button type="button" class="ap-close" id="apClose" aria-label="Close">×</button>
+      </div>
+      <div class="ap-tabs">
+        <button type="button" class="ap-tab active" data-tab="ai">✨ AI Assistant</button>
+        <button type="button" class="ap-tab" data-tab="live">
+          💬 Live Chat
+          <span class="tab-dot" id="liveUnreadDot">0</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- AI Tab -->
+    <div class="ap-pane active" id="paneAi">
+      <div class="ap-messages" id="aiMessages"></div>
+      <div class="prompt-strip" id="promptStrip"></div>
+      <form class="ap-input-bar" id="aiForm">
+        <input type="text" id="aiInput" placeholder="Ask about services, timings, Ayushman, address..." autocomplete="off" />
+        <button type="submit" class="ap-send" aria-label="Send">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></svg>
+        </button>
+      </form>
+    </div>
+
+    <!-- Live Chat Tab (Synced Real-Time with admin.html) -->
+    <div class="ap-pane" id="paneLive">
+      <div class="ap-messages" id="liveMessages"></div>
+      <form class="ap-input-bar" id="liveForm" style="display: none;">
+        <input type="text" id="liveInput" placeholder="Reply to Hospital Admin..." autocomplete="off" />
+        <button type="submit" class="ap-send" style="background: var(--navy-900);" aria-label="Send live message">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></svg>
+        </button>
+      </form>
+    </div>
+  </aside>
+
+  <div class="toast-container" id="toastContainer"></div>
+
+  <script src="https://www.gstatic.com/firebasejs/11.6.0/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/11.6.0/firebase-auth-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/11.6.0/firebase-firestore-compat.js"></script>
+  <script src="shared/hospital-data.js"></script>
+  <script src="shared/firebase-config.js"></script>
+  <script src="shared/store.js"></script>
+  <script src="shared/ai-engine.js"></script>
+  <script>
+    (function () {
+      const DATA = window.ALRAHMAN_DATA;
+      const Store = window.AlRahmanStore;
+      const AI = window.AlRahmanAI;
+
+      let lang = localStorage.getItem("alrahman_lang") || "en";
+      let activeTab = "ai";
+      let aiInitialized = false;
+
+      const ICONS = {
+        ear: '<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 8.5a6.5 6.5 0 1 1 13 0c0 6-6 6-6 10a3.5 3.5 0 1 1-7 0"/><path d="M15 8.5a2.5 2.5 0 0 0-5 0v1a2 2 0 1 1 0 4"/></svg>',
+        eye: '<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></svg>',
+        ambulance: '<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M10 10H6M8 8v4"/><path d="M14 18V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v11a1 1 0 0 0 1 1h2"/><path d="M19 18h2a1 1 0 0 0 1-1v-3.28a1 1 0 0 0-.68-.95l-1.92-.64a1 1 0 0 1-.57-.49l-1.08-2.16A1 1 0 0 0 16.85 9H14"/><circle cx="7" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></svg>',
+        scalpel: '<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m14.5 17.5 3 3 3-3-3-3Z"/><path d="M3 21 17 7"/><path d="M14 4h6v6"/></svg>',
+        heart: '<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg>',
+        stethoscope: '<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4.8 2.3A.3.3 0 1 0 5 2H4a2 2 0 0 0-2 2v5a6 6 0 0 0 6 6v0a6 6 0 0 0 6-6V4a2 2 0 0 0-2-2h-1"/><path d="M8 15v1a6 6 0 0 0 6 6v0a6 6 0 0 0 6-6v-4"/><circle cx="20" cy="10" r="2"/></svg>',
+        mic: '<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2M12 19v3"/></svg>',
+        lab: '<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M10 2v7.31L4.6 18.4A2 2 0 0 0 6.3 21h11.4a2 2 0 0 0 1.7-2.6L14 9.31V2"/><path d="M8.5 2h7M7 16h10"/></svg>',
+        brain: '<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5a3 3 0 1 0-5.997.125 4 4 0 0 0-2.526 5.77 4 4 0 0 0 .556 6.588A4 4 0 1 0 12 18Z"/><path d="M12 5a3 3 0 1 1 5.997.125 4 4 0 0 1 2.526 5.77 4 4 0 0 1-.556 6.588A4 4 0 1 1 12 18Z"/><path d="M12 5v13"/></svg>',
+        clock: '<svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>',
+        shield: '<svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>',
+        wheelchair: '<svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="5" r="2"/><path d="M9 12h6l2 7M12 12v4M8 21a4 4 0 1 1 6-3.4"/></svg>',
+        card: '<svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg>',
+        sparkle: '<svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="m12 3-1.9 5.8a2 2 0 0 1-1.3 1.3L3 12l5.8 1.9a2 2 0 0 1 1.3 1.3L12 21l1.9-5.8a2 2 0 0 1 1.3-1.3L21 12l-5.8-1.9a2 2 0 0 1-1.3-1.3Z"/></svg>',
+        pin: '<svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>'
+      };
+
+      function showToast(msg, type = "") {
+        const c = document.getElementById("toastContainer");
+        const el = document.createElement("div");
+        el.className = "toast " + type;
+        el.textContent = msg;
+        c.appendChild(el);
+        setTimeout(() => el.remove(), 3600);
+      }
+
+      function applySettings() {
+        const s = Store.getSettings();
+        const noticeBar = document.getElementById("noticeBar");
+        noticeBar.style.display = s.showNotice === false ? "none" : "flex";
+        document.getElementById("noticeText").textContent =
+          lang === "hi" ? s.noticeBannerHi : s.noticeBannerEn;
+
+        const phone = s.primaryPhone || DATA.identity.primaryPhone;
+        const tel = "tel:" + Store.formatPhoneDigits(phone);
+        document.getElementById("heroPhoneLink").textContent = "📞 " + phone;
+        document.getElementById("heroPhoneLink").href = tel;
+        document.getElementById("stripCallBtn").href = tel;
+        document.getElementById("footerPhone").textContent = "📞 " + phone;
+        document.getElementById("footerPhone").href = tel;
+        document.getElementById("contactPhones").textContent =
+          [phone, s.altPhone1, s.altPhone2].filter(Boolean).join(" • ");
+
+        const waMsg = lang === "hi"
+          ? "नमस्ते अल-रहमान हॉस्पिटल, मुझे जानकारी चाहिए।"
+          : "Hello Al-Rahman Hospital, I would like some information.";
+        const waUrl = Store.buildWhatsappUrl(s.managerWhatsapp, waMsg);
+        document.getElementById("heroWaBtn").href = waUrl;
+        document.getElementById("fabWa").href = waUrl;
+        document.getElementById("ayWaBtn").href = Store.buildWhatsappUrl(
+          s.managerWhatsapp,
+          lang === "hi"
+            ? "नमस्ते, मुझे आयुष्मान भारत PM-JAY पात्रता के बारे में जानकारी चाहिए।"
+            : "Hello, I want to check Ayushman Bharat PM-JAY eligibility at Al-Rahman Hospital."
+        );
+      }
+
+      function renderDynamicSections() {
+        const t = DATA.ui[lang];
+        document.documentElement.lang = lang;
+        document.getElementById("langEn").classList.toggle("active", lang === "en");
+        document.getElementById("langHi").classList.toggle("active", lang === "hi");
+        document.getElementById("brandName").textContent =
+          lang === "hi" ? DATA.identity.nameHi : DATA.identity.nameEn;
+        document.getElementById("contactAddr").textContent =
+          lang === "hi" ? DATA.identity.addressHi : DATA.identity.addressEn;
+        document.getElementById("aiInput").placeholder = t.aiPlaceholder;
+
+        document.querySelectorAll("[data-i18n]").forEach((el) => {
+          const key = el.getAttribute("data-i18n");
+          if (t[key]) el.textContent = t[key];
+        });
+
+        // Departments
+        const deptGrid = document.getElementById("deptGrid");
+        deptGrid.innerHTML = DATA.departments
+          .map((d) => {
+            const isEm = d.id === "emergency";
+            const title = lang === "hi" ? d.titleHi : d.titleEn;
+            const desc = lang === "hi" ? d.shortHi : d.shortEn;
+            const badge = lang === "hi" ? d.badgeHi : d.badgeEn;
+            return `
+              <article class="dept-card">
+                <div class="dept-top">
+                  <div class="dept-ico ${isEm ? "emergency" : ""}">${ICONS[d.icon] || ICONS.stethoscope}</div>
+                  <span class="dept-badge ${isEm ? "urgent" : ""}">${badge}</span>
+                </div>
+                <h3>${title}</h3>
+                <p>${desc}</p>
+                <div class="dept-actions">
+                  <button type="button" class="ask-ai-chip" data-ask="${title}">✨ ${t.askAiBtn}</button>
+                  ${
+                    isEm
+                      ? `<button type="button" onclick="location.href='emergency.html'" style="color:var(--red-600);border-color:#fecaca;background:var(--red-50);">🚨 Emergency</button>`
+                      : `<button type="button" data-inquire="${d.titleEn}">💬 ${t.inquireBtn}</button>`
+                  }
+                </div>
+              </article>`;
+          })
+          .join("");
+
+        deptGrid.querySelectorAll("[data-ask]").forEach((btn) => {
+          btn.addEventListener("click", () => {
+            openDrawer("ai");
+            sendAiPrompt(
+              lang === "hi"
+                ? `${btn.dataset.ask} के बारे में पूरी जानकारी दें`
+                : `Tell me about ${btn.dataset.ask}`
+            );
+          });
+        });
+        deptGrid.querySelectorAll("[data-inquire]").forEach((btn) => {
+          btn.addEventListener("click", () => {
+            document.getElementById("cTopic").value =
+              Array.from(document.getElementById("cTopic").options).find((o) =>
+                o.value.toLowerCase().includes(btn.dataset.inquire.split(" ")[0].toLowerCase())
+              )?.value || "General Inquiry";
+            document.getElementById("contact").scrollIntoView({ behavior: "smooth" });
+            document.getElementById("cName").focus();
+          });
+        });
+
+        // Ayushman Docs
+        document.getElementById("ayDocsList").innerHTML = DATA.ayushmanDocs
+          .map((doc) => `<li><span class="check-dot">✓</span><span>${lang === "hi" ? doc.hi : doc.en}</span></li>`)
+          .join("");
+
+        // Facilities
+        document.getElementById("facGrid").innerHTML = DATA.facilities
+          .map(
+            (f) => `
+              <div class="fac-card">
+                <div class="fac-ico">${ICONS[f.icon] || ICONS.shield}</div>
+                <h4>${lang === "hi" ? f.titleHi : f.titleEn}</h4>
+                <p>${lang === "hi" ? f.descHi : f.descEn}</p>
+              </div>`
+          )
+          .join("");
+
+        // Rating Bars
+        document.getElementById("ratingBars").innerHTML = DATA.identity.ratingBreakdown
+          .map(
+            (r) => `
+              <div class="bar-row">
+                <span style="width:24px;">${r.stars}★</span>
+                <div class="bar-track"><div class="bar-fill" style="width:${r.pct}%;"></div></div>
+                <span style="width:22px;text-align:right;">${r.count}</span>
+              </div>`
+          )
+          .join("");
+
+        // Reviews
+        document.getElementById("reviewCards").innerHTML = DATA.reviews
+          .map(
+            (rv) => `
+              <div class="review-card">
+                <div class="review-head">
+                  <span class="review-author">${rv.name}</span>
+                  <span class="star-gold" style="font-size:0.85rem;">${"★".repeat(rv.rating)}</span>
+                </div>
+                <p>“${rv.text}”</p>
+                <span style="font-size:0.74rem;color:#78909c;font-weight:600;">${rv.time}</span>
+              </div>`
+          )
+          .join("");
+
+        // AI Prompt Chips
+        renderPromptStrip();
+        applySettings();
+      }
+
+      function renderPromptStrip() {
+        const strip = document.getElementById("promptStrip");
+        strip.innerHTML = DATA.quickPrompts
+          .map(
+            (p) =>
+              `<button type="button" class="prompt-chip" data-q="${p.q}">${lang === "hi" ? p.labelHi : p.labelEn}</button>`
+          )
+          .join("");
+        strip.querySelectorAll("[data-q]").forEach((btn) => {
+          btn.addEventListener("click", () => sendAiPrompt(btn.dataset.q));
+        });
+      }
+
+      function openDrawer(tab = "ai") {
+        document.getElementById("assistantPanel").classList.add("open");
+        switchTab(tab);
+        if (!aiInitialized) {
+          aiInitialized = true;
+          const greeting = AI.ask(lang === "hi" ? "नमस्ते" : "hello");
+          appendAiBubble("bot", greeting);
+        }
+      }
+
+      function closeDrawer() {
+        document.getElementById("assistantPanel").classList.remove("open");
+      }
+
+      function switchTab(tab) {
+        activeTab = tab;
+        document.querySelectorAll(".ap-tab").forEach((t) => {
+          t.classList.toggle("active", t.dataset.tab === tab);
+        });
+        document.getElementById("paneAi").classList.toggle("active", tab === "ai");
+        document.getElementById("paneLive").classList.toggle("active", tab === "live");
+        if (tab === "live") {
+          renderLiveChat();
+          const tid = Store.getActivePatientThreadId();
+          if (tid) Store.markThreadRead(tid, "patient");
+          updateUnreadBadges();
+        }
+      }
+
+      function appendAiBubble(sender, payload) {
+        const box = document.getElementById("aiMessages");
+        const el = document.createElement("div");
+        el.className = "bubble " + sender;
+
+        if (sender === "user") {
+          el.textContent = payload;
+        } else {
+          el.innerHTML = AI.formatRichText(payload.text);
+          if (Array.isArray(payload.actions) && payload.actions.length) {
+            const actWrap = document.createElement("div");
+            actWrap.className = "bubble-actions";
+            payload.actions.forEach((a) => {
+              if (a.action === "open_live_chat") {
+                const b = document.createElement("button");
+                b.type = "button";
+                b.className = "b-act " + (a.style || "");
+                b.textContent = a.label;
+                b.addEventListener("click", () => switchTab("live"));
+                actWrap.appendChild(b);
+              } else {
+                const link = document.createElement("a");
+                link.className = "b-act " + (a.style || "");
+                link.href = a.href;
+                link.textContent = a.label;
+                if (a.external) {
+                  link.target = "_blank";
+                  link.rel = "noopener";
+                }
+                actWrap.appendChild(link);
+              }
+            });
+            el.appendChild(actWrap);
+          }
+
+          if (Array.isArray(payload.followUps) && payload.followUps.length) {
+            const fu = document.createElement("div");
+            fu.className = "bubble-actions";
+            payload.followUps.forEach((fid) => {
+              const p = DATA.quickPrompts.find((x) => x.id === fid);
+              if (!p) return;
+              const b = document.createElement("button");
+              b.type = "button";
+              b.className = "b-act";
+              b.textContent = lang === "hi" ? p.labelHi : p.labelEn;
+              b.addEventListener("click", () => sendAiPrompt(p.q));
+              fu.appendChild(b);
+            });
+            el.appendChild(fu);
+          }
+        }
+
+        box.appendChild(el);
+        box.scrollTop = box.scrollHeight;
+      }
+
+      function sendAiPrompt(text) {
+        const clean = String(text || "").trim();
+        if (!clean) return;
+        appendAiBubble("user", clean);
+        const box = document.getElementById("aiMessages");
+        const typing = document.createElement("div");
+        typing.className = "bubble bot";
+        typing.textContent = "Thinking...";
+        box.appendChild(typing);
+        box.scrollTop = box.scrollHeight;
+
+        setTimeout(() => {
+          typing.remove();
+          const answer = AI.ask(clean);
+          appendAiBubble("bot", answer);
+        }, 280);
+      }
+
+      function renderLiveChat() {
+        const box = document.getElementById("liveMessages");
+        const form = document.getElementById("liveForm");
+        const db = Store.load();
+        const tid = Store.getActivePatientThreadId();
+        const thread = tid ? db.threads.find((t) => t.id === tid) : null;
+
+        if (!thread) {
+          form.style.display = "none";
+          box.innerHTML = `
+            <form class="live-intro-box" id="quickStartChatForm">
+              <h4>💬 Start Live Chat with Hospital Admin</h4>
+              <p>Send a message right now — it appears instantaneously in the Hospital Admin Panel where they can reply live.</p>
+              <div class="field"><label>Name</label><input id="qsName" required placeholder="Your name" /></div>
+              <div class="field"><label>Mobile Number</label><input id="qsPhone" required placeholder="10-digit mobile" /></div>
+              <div class="field"><label>Message</label><textarea id="qsMsg" required style="min-height:70px;" placeholder="How can our hospital help you?"></textarea></div>
+              <button type="submit" class="btn btn-primary btn-sm">Start Live Chat</button>
+              <a href="https://coderanand936941.github.io/al-rahman-hospital-balrampur-admin/" target="_blank" rel="noopener" style="font-size:0.75rem;color:var(--teal-600);font-weight:700;text-align:center;">Open Admin Portal ↗</a>
+            </form>`;
+          document.getElementById("quickStartChatForm").addEventListener("submit", async (e) => {
+            e.preventDefault();
+            const btn = e.target.querySelector("button[type='submit']");
+            btn.disabled = true;
+            btn.textContent = "Sending...";
+            try {
+              await Store.createOrAppendPatientMessage({
+                patientName: document.getElementById("qsName").value,
+                phone: document.getElementById("qsPhone").value,
+                topic: "Live Website Chat",
+                text: document.getElementById("qsMsg").value
+              });
+              showToast("Message sent live! Admin can reply now.", "success");
+              renderLiveChat();
+            } catch (err) {
+              showToast(err && err.message ? err.message : "Could not send message.", "danger");
+              btn.disabled = false;
+              btn.textContent = "Start Live Chat";
+            }
+          });
+          return;
+        }
+
+        form.style.display = "flex";
+        box.innerHTML = `
+          <div style="font-size:0.75rem;color:var(--text-muted);text-align:center;background:#fff;padding:6px 10px;border-radius:10px;border:1px solid var(--border);">
+            Chatting as <strong>${thread.patientName}</strong> • Status: <strong style="color:var(--teal-600);">${thread.status}</strong>
+            <button type="button" id="newChatReset" style="border:none;background:none;color:var(--red-600);font-weight:700;cursor:pointer;margin-left:6px;font-size:0.74rem;">New Chat</button>
+          </div>
+          ${thread.messages
+            .map(
+              (m) => `
+              <div class="bubble ${m.sender === "patient" ? "patient" : "admin"}">
+                ${m.sender === "admin" ? '<div style="font-size:0.7rem;font-weight:800;color:var(--teal-600);margin-bottom:3px;">Al-Rahman Hospital Admin</div>' : ""}
+                ${String(m.text).replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/\n/g, "<br>")}
+                <span class="bubble-time">${Store.formatClock(m.timestamp)}</span>
+              </div>`
+            )
+            .join("")}
+        `;
+        box.scrollTop = box.scrollHeight;
+        document.getElementById("newChatReset").addEventListener("click", () => {
+          Store.setActivePatientThreadId(null);
+          renderLiveChat();
+        });
+      }
+
+      function updateUnreadBadges() {
+        const db = Store.load();
+        const tid = Store.getActivePatientThreadId();
+        const thread = tid ? db.threads.find((t) => t.id === tid) : null;
+        const count = thread ? thread.unreadPatient || 0 : 0;
+
+        const fabBadge = document.getElementById("fabUnreadBadge");
+        const tabDot = document.getElementById("liveUnreadDot");
+        fabBadge.textContent = count;
+        tabDot.textContent = count;
+        fabBadge.classList.toggle("show", count > 0);
+        tabDot.classList.toggle("show", count > 0);
+      }
+
+      // Wire events
+      document.getElementById("langEn").addEventListener("click", () => {
+        lang = "en";
+        localStorage.setItem("alrahman_lang", lang);
+        renderDynamicSections();
+      });
+      document.getElementById("langHi").addEventListener("click", () => {
+        lang = "hi";
+        localStorage.setItem("alrahman_lang", lang);
+        renderDynamicSections();
+      });
+      document.getElementById("menuToggle").addEventListener("click", () => {
+        document.getElementById("mobileDrawer").classList.toggle("open");
+      });
+      document.querySelectorAll("#mobileDrawer a").forEach((a) =>
+        a.addEventListener("click", () => document.getElementById("mobileDrawer").classList.remove("open"))
+      );
+
+      document.getElementById("fabAi").addEventListener("click", () => {
+        const panel = document.getElementById("assistantPanel");
+        if (panel.classList.contains("open")) closeDrawer();
+        else openDrawer("ai");
+      });
+      document.getElementById("apClose").addEventListener("click", closeDrawer);
+      document.getElementById("heroChatBtn").addEventListener("click", () => openDrawer("live"));
+      document.getElementById("openLiveChatFromForm").addEventListener("click", () => openDrawer("live"));
+      document.getElementById("ayAiBtn").addEventListener("click", () => {
+        openDrawer("ai");
+        sendAiPrompt(lang === "hi" ? "आयुष्मान भारत कार्ड के बारे में बताएं" : "Tell me about Ayushman Bharat PM-JAY card");
+      });
+
+      document.querySelectorAll(".ap-tab").forEach((t) => {
+        t.addEventListener("click", () => switchTab(t.dataset.tab));
+      });
+
+      document.getElementById("aiForm").addEventListener("submit", (e) => {
+        e.preventDefault();
+        const input = document.getElementById("aiInput");
+        const val = input.value.trim();
+        if (!val) return;
+        input.value = "";
+        sendAiPrompt(val);
+      });
+
+      document.getElementById("liveForm").addEventListener("submit", async (e) => {
+        e.preventDefault();
+        const input = document.getElementById("liveInput");
+        const val = input.value.trim();
+        if (!val) return;
+        input.value = "";
+        const tid = Store.getActivePatientThreadId();
+        try {
+          await Store.createOrAppendPatientMessage({ threadId: tid, text: val });
+          renderLiveChat();
+        } catch (err) {
+          showToast(err && err.message ? err.message : "Failed to send message.", "danger");
+        }
+      });
+
+      document.getElementById("contactForm").addEventListener("submit", async (e) => {
+        e.preventDefault();
+        const name = document.getElementById("cName").value.trim();
+        const phone = document.getElementById("cPhone").value.trim();
+        const topic = document.getElementById("cTopic").value;
+        const text = document.getElementById("cMsg").value.trim();
+        if (!name || !phone || !text) return;
+        const btn = e.target.querySelector("button[type='submit']");
+        const orig = btn.textContent;
+        btn.disabled = true;
+        btn.textContent = "Sending...";
+        try {
+          await Store.createOrAppendPatientMessage({
+            patientName: name,
+            phone,
+            topic,
+            text,
+            threadId: Store.getActivePatientThreadId()
+          });
+          document.getElementById("cMsg").value = "";
+          showToast("Message delivered live to Hospital Admin!", "success");
+          openDrawer("live");
+        } catch (err) {
+          showToast(err && err.message ? err.message : "Failed to deliver message.", "danger");
+        } finally {
+          btn.disabled = false;
+          btn.textContent = orig;
+        }
+      });
+
+      // Live real-time sync with Admin replies & Settings
+      Store.subscribe((ev) => {
+        if (ev.type === "settings_updated") applySettings();
+        if (ev.type === "admin_reply") {
+          const panelOpenOnLive =
+            document.getElementById("assistantPanel").classList.contains("open") &&
+            activeTab === "live";
+          if (panelOpenOnLive) {
+            const tid = Store.getActivePatientThreadId();
+            if (tid && ev.meta && ev.meta.threadId === tid) {
+              Store.markThreadRead(tid, "patient");
+            }
+            renderLiveChat();
+          } else {
+            Store.playAlertTone("chat");
+            showToast("New reply from Al-Rahman Hospital Admin!", "success");
+          }
+          updateUnreadBadges();
+        } else if (
+          ev.type === "thread_messages" ||
+          ev.type === "thread_status" ||
+          ev.type === "thread_deleted" ||
+          ev.type === "storage"
+        ) {
+          if (activeTab === "live") renderLiveChat();
+          updateUnreadBadges();
+        }
+      });
+
+      renderDynamicSections();
+      updateUnreadBadges();
+      Store.initPatientCloud().then(() => {
+        applySettings();
+        if (activeTab === "live") renderLiveChat();
+        updateUnreadBadges();
+      });
+    })();
+  </script>
+</body>
+</html>
