@@ -1,0 +1,621 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>24×7 Emergency & Ambulance Alert — Al-Rahman Hospital, Balrampur</title>
+  <link rel="stylesheet" href="shared/styles.css" />
+  <style>
+    body {
+      background: #f9f6f6;
+    }
+    .em-hero {
+      background: linear-gradient(135deg, #450a0a 0%, #991b1b 55%, #dc2626 100%);
+      color: #fff;
+      padding: 40px 0 68px;
+    }
+    .em-hero-inner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+    }
+    .em-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(255, 255, 255, 0.16);
+      border: 1px solid rgba(255, 255, 255, 0.3);
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 800;
+      letter-spacing: 0.06em;
+      margin-bottom: 14px;
+    }
+    .em-hero h1 {
+      margin: 0 0 10px;
+      font-size: clamp(1.9rem, 4vw, 2.9rem);
+      line-height: 1.1;
+      letter-spacing: -0.025em;
+    }
+    .em-hero p {
+      margin: 0;
+      color: #fee2e2;
+      max-width: 610px;
+      font-size: 1rem;
+    }
+    .call-cards {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .em-layout {
+      margin-top: -38px;
+      padding-bottom: 70px;
+      display: grid;
+      grid-template-columns: 1.25fr 0.75fr;
+      gap: 28px;
+      align-items: start;
+    }
+    .card {
+      background: #fff;
+      border: 1px solid #eadede;
+      border-radius: 24px;
+      padding: 30px;
+      box-shadow: var(--shadow-md);
+    }
+    .type-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 10px;
+      margin-top: 8px;
+    }
+    .type-btn {
+      border: 1.5px solid var(--border);
+      background: #fff;
+      border-radius: 14px;
+      padding: 12px 8px;
+      text-align: center;
+      cursor: pointer;
+      transition: all 0.16s ease;
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: var(--navy-900);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 5px;
+    }
+    .type-btn span.ico {
+      font-size: 1.35rem;
+    }
+    .type-btn:hover {
+      border-color: #f87171;
+      background: #fef2f2;
+    }
+    .type-btn.active {
+      border-color: var(--red-600);
+      background: #fef2f2;
+      color: var(--red-700);
+      box-shadow: 0 0 0 3px rgba(220, 38, 38, 0.12);
+    }
+    .form-2 {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+      margin-top: 16px;
+    }
+    .full { grid-column: 1 / -1; }
+    .area-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-top: 6px;
+    }
+    .area-chip {
+      border: 1px solid var(--border);
+      background: var(--sky-50);
+      color: var(--navy-900);
+      font-size: 0.74rem;
+      font-weight: 700;
+      padding: 5px 10px;
+      border-radius: 999px;
+      cursor: pointer;
+    }
+    .area-chip:hover {
+      border-color: var(--teal-600);
+    }
+    .gps-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      border: 1.5px dashed var(--teal-600);
+      background: var(--teal-50);
+      color: #0f766e;
+      font-size: 0.83rem;
+      font-weight: 700;
+      padding: 9px 14px;
+      border-radius: 12px;
+      cursor: pointer;
+      margin-top: 6px;
+    }
+    .gps-status {
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: var(--text-muted);
+      margin-top: 6px;
+    }
+    .alert-note {
+      background: #fef2f2;
+      border: 1px solid #fecaca;
+      border-radius: 14px;
+      padding: 13px 15px;
+      font-size: 0.84rem;
+      color: #991b1b;
+      margin-top: 16px;
+      font-weight: 600;
+    }
+
+    /* Confirmation Screen */
+    .confirm-box {
+      display: none;
+      text-align: center;
+    }
+    .confirm-box.show {
+      display: block;
+    }
+    .confirm-icon {
+      width: 68px;
+      height: 68px;
+      border-radius: 999px;
+      background: #dcfce7;
+      color: #16a34a;
+      display: grid;
+      place-items: center;
+      font-size: 2rem;
+      margin: 0 auto 14px;
+    }
+    .tracker {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+      margin: 22px 0;
+    }
+    .step-node {
+      border: 1.5px solid var(--border);
+      border-radius: 14px;
+      padding: 12px 8px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: var(--text-muted);
+      background: var(--bg);
+    }
+    .step-node.done {
+      border-color: #16a34a;
+      background: #f0fdf4;
+      color: #166534;
+    }
+    .wa-preview {
+      background: #f0fdf4;
+      border: 1px solid #bbf7d0;
+      border-radius: 14px;
+      padding: 14px;
+      text-align: left;
+      font-size: 0.8rem;
+      white-space: pre-wrap;
+      color: #14532d;
+      margin: 16px 0;
+      max-height: 210px;
+      overflow-y: auto;
+    }
+
+    /* Side Info */
+    .aid-item {
+      border-bottom: 1px solid var(--border);
+      padding: 12px 0;
+    }
+    .aid-item:last-child { border-bottom: none; }
+    .aid-item summary {
+      font-weight: 700;
+      font-size: 0.91rem;
+      color: var(--navy-900);
+      cursor: pointer;
+    }
+    .aid-item p {
+      margin: 8px 0 0;
+      font-size: 0.85rem;
+      color: var(--text-muted);
+    }
+
+    @media (max-width: 960px) {
+      .em-layout {
+        grid-template-columns: 1fr;
+      }
+      .type-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+    @media (max-width: 600px) {
+      .form-2 {
+        grid-template-columns: 1fr;
+      }
+      .card {
+        padding: 22px 18px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand">
+        <div class="brand-mark" style="background: linear-gradient(135deg, #991b1b, #dc2626);">+</div>
+        <div>
+          <div class="brand-title">Al-Rahman Hospital</div>
+          <div class="brand-sub">24×7 Emergency & Ambulance Desk</div>
+        </div>
+      </a>
+      <div class="nav-actions">
+        <a href="index.html" class="btn btn-ghost btn-sm">← Main Website</a>
+        <a href="https://coderanand936941.github.io/al-rahman-hospital-balrampur-admin/" target="_blank" rel="noopener" class="btn btn-ghost btn-sm nav-admin-btn">Admin</a>
+        <a href="tel:918318675558" id="navCallBtn" class="btn btn-emergency btn-sm">📞 Call Now</a>
+      </div>
+    </div>
+  </header>
+
+  <section class="em-hero">
+    <div class="container em-hero-inner">
+      <div>
+        <div class="em-pill"><span class="notice-dot"></span> 24 HOURS ACTIVE • BALRAMPUR</div>
+        <h1>Emergency & Ambulance Request</h1>
+        <p>
+          Fill out patient & location details below. On submit, an urgent alert is sent instantaneously to the <strong>Hospital Admin Panel</strong> AND opens a pre-filled <strong>WhatsApp Emergency Alert to the Hospital Manager</strong>.
+        </p>
+      </div>
+      <div class="call-cards">
+        <a href="tel:918318675558" id="heroCallPrimary" class="btn btn-lg" style="background:#fff;color:var(--red-700);">
+          📞 Call +91 83186 75558
+        </a>
+        <a href="tel:919219152455" id="heroCallAlt" class="btn btn-outline-light btn-lg">
+          📞 Alt: +91 92191 52455
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <main class="container em-layout">
+    <!-- Form Card -->
+    <div class="card">
+      <div id="formWrap">
+        <h2 style="margin: 0 0 4px; color: var(--navy-900); font-size: 1.38rem;">🚑 Request Ambulance / Urgent Assistance</h2>
+        <p style="margin: 0 0 18px; color: var(--text-muted); font-size: 0.9rem;">
+          तुरंत सहायता के लिए नीचे विवरण भरें। सबमिट करते ही मैनेजर के WhatsApp पर अलर्ट मैसेज खुल जाएगा।
+        </p>
+
+        <form id="emergencyForm">
+          <label style="font-size: 0.84rem; font-weight: 700; color: var(--navy-900);">Select Emergency Type *</label>
+          <div class="type-grid" id="typeGrid">
+            <button type="button" class="type-btn active" data-type="Ambulance Required"><span class="ico">🚑</span>Ambulance</button>
+            <button type="button" class="type-btn" data-type="Accident / Trauma"><span class="ico">🩹</span>Accident</button>
+            <button type="button" class="type-btn" data-type="Chest Pain / Cardiac"><span class="ico">❤️</span>Cardiac / Chest</button>
+            <button type="button" class="type-btn" data-type="Breathing Difficulty"><span class="ico">🫁</span>Breathing</button>
+            <button type="button" class="type-btn" data-type="Maternity / Pregnancy"><span class="ico">🤰</span>Maternity</button>
+            <button type="button" class="type-btn" data-type="Severe Bleeding / ENT"><span class="ico">🩸</span>Bleeding / ENT</button>
+            <button type="button" class="type-btn" data-type="Unconscious / Stroke"><span class="ico">🧠</span>Stroke / Faint</button>
+            <button type="button" class="type-btn" data-type="Other Medical Emergency"><span class="ico">⚠️</span>Other Urgent</button>
+          </div>
+
+          <div class="form-2">
+            <div class="field">
+              <label for="eName">Patient / Caller Name *</label>
+              <input id="eName" type="text" required placeholder="e.g. Mohd. Arif" />
+            </div>
+            <div class="field">
+              <label for="ePhone">Mobile Number *</label>
+              <input id="ePhone" type="tel" required placeholder="10-digit reachable number" />
+            </div>
+            <div class="field">
+              <label for="ePriority">Urgency Level</label>
+              <select id="ePriority">
+                <option value="Critical">🔴 Critical — Immediate Dispatch</option>
+                <option value="Urgent">🟠 Urgent — Fast Response</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="eAge">Patient Age / Gender (Optional)</label>
+              <input id="eAge" type="text" placeholder="e.g. 52 yrs, Male" />
+            </div>
+            <div class="field full">
+              <label for="eAddress">Pickup Address & Nearest Landmark *</label>
+              <textarea id="eAddress" required style="min-height: 78px;" placeholder="House/shop, road, mohalla, nearest landmark in Balrampur..."></textarea>
+              <div class="area-chips">
+                <button type="button" class="area-chip" data-area="Civil Lines, Balrampur">Civil Lines</button>
+                <button type="button" class="area-chip" data-area="Near Bus Station, Balrampur">Bus Station Rd</button>
+                <button type="button" class="area-chip" data-area="Mohalla Chikni, Balrampur">Mohalla Chikni</button>
+                <button type="button" class="area-chip" data-area="Tulsipur Road Crossing, Balrampur">Tulsipur Rd</button>
+                <button type="button" class="area-chip" data-area="Bahadurpur, Balrampur">Bahadurpur</button>
+                <button type="button" class="area-chip" data-area="Gonda Road, Balrampur">Gonda Rd</button>
+              </div>
+              <div>
+                <button type="button" class="gps-btn" id="gpsBtn">📍 Use My Live GPS Location</button>
+                <div class="gps-status" id="gpsStatus">Adds an exact Google Maps pin to the Manager WhatsApp alert.</div>
+              </div>
+            </div>
+            <div class="field full">
+              <label for="eNotes">Patient Condition / Extra Notes</label>
+              <textarea id="eNotes" style="min-height: 75px;" placeholder="Conscious/unconscious, oxygen needed, floor number, landmark instructions..."></textarea>
+            </div>
+          </div>
+
+          <div class="alert-note">
+            ⚡ Manager WhatsApp Alert Target: <span id="managerWaDisplay">+91 83186 75558</span> (configurable in Admin → Settings). Submitting sends this alert to the Admin Dashboard AND opens WhatsApp immediately.
+          </div>
+
+          <div style="display: flex; flex-wrap: wrap; gap: 12px; margin-top: 20px;">
+            <button type="submit" class="btn btn-emergency btn-lg" style="flex: 1;">
+              🚨 Send Emergency Alert & Notify Manager on WhatsApp
+            </button>
+          </div>
+        </form>
+      </div>
+
+      <!-- Confirmation View -->
+      <div class="confirm-box" id="confirmBox">
+        <div class="confirm-icon">✓</div>
+        <h2 style="margin: 0 0 6px; color: var(--navy-900);">Emergency Alert Sent!</h2>
+        <p style="margin: 0; color: var(--text-muted); font-size: 0.94rem;">
+          Request ID: <strong id="confId"></strong> • Sent to Hospital Admin Dashboard
+        </p>
+
+        <div class="tracker">
+          <div class="step-node done" id="trkPending">1. Alert Logged</div>
+          <div class="step-node" id="trkDispatched">2. Dispatched</div>
+          <div class="step-node" id="trkCompleted">3. Completed</div>
+        </div>
+
+        <p style="font-size: 0.85rem; color: var(--text-muted); margin-bottom: 10px;">
+          If WhatsApp didn't open automatically (popup blocker), tap the green button below to alert the Manager immediately:
+        </p>
+
+        <div style="display: flex; flex-wrap: wrap; gap: 10px; justify-content: center;">
+          <a href="#" id="confWaBtn" target="_blank" rel="noopener" class="btn btn-whatsapp btn-lg">
+            📲 Open Manager WhatsApp Alert
+          </a>
+          <a href="tel:918318675558" id="confCallBtn" class="btn btn-emergency btn-lg">
+            📞 Call Hospital Now
+          </a>
+        </div>
+
+        <div class="wa-preview" id="waPreviewText"></div>
+
+        <div style="display: flex; flex-wrap: wrap; gap: 10px; justify-content: center;">
+          <button type="button" class="btn btn-ghost btn-sm" id="copyAlertBtn">📋 Copy Alert Message</button>
+          <a href="https://coderanand936941.github.io/al-rahman-hospital-balrampur-admin/" target="_blank" rel="noopener" class="btn btn-ghost btn-sm">Open Admin Alerts ↗</a>
+          <button type="button" class="btn btn-ghost btn-sm" id="newRequestBtn">Submit Another Request</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Right Column: Hospital Emergency Info & First Aid -->
+    <div style="display: flex; flex-direction: column; gap: 20px;">
+      <div class="card" style="padding: 24px;">
+        <h3 style="margin: 0 0 12px; color: var(--navy-900); font-size: 1.05rem;">🏥 Emergency Entrance Location</h3>
+        <p style="margin: 0 0 12px; font-size: 0.88rem; color: var(--text-muted);">
+          <strong>Al-Rahman Hospital</strong><br/>
+          Near Civil Lines, Bus Station Rd, Mohalla Chikni, Balrampur, UP 271201<br/>
+          Landmark: Near Kali Mata Mandir<br/>
+          Plus Code: <code>C5HF+H3</code>
+        </p>
+        <iframe
+          style="width:100%;height:195px;border:0;border-radius:14px;"
+          loading="lazy"
+          title="Al-Rahman Hospital Map"
+          src="https://maps.google.com/maps?q=27.4289887,82.1726925&z=16&output=embed">
+        </iframe>
+        <a href="https://www.google.com/maps/search/?api=1&query=27.4289887,82.1726925" target="_blank" rel="noopener" class="btn btn-primary btn-sm" style="width:100%;margin-top:12px;">
+          🗺️ Navigate with Google Maps
+        </a>
+      </div>
+
+      <div class="card" style="padding: 24px;">
+        <h3 style="margin: 0 0 8px; color: var(--navy-900); font-size: 1.05rem;">🩹 Basic Waiting Guidance</h3>
+        <p style="margin: 0 0 10px; font-size: 0.8rem; color: var(--text-muted);">General safety steps while ambulance is on the way:</p>
+        <details class="aid-item" open>
+          <summary>Road Accident / Severe Bleeding</summary>
+          <p>Apply firm, clean cloth pressure on bleeding wounds. Do not move the patient's neck/spine unless in immediate danger (fire/traffic).</p>
+        </details>
+        <details class="aid-item">
+          <summary>Chest Pain / Suspected Heart Attack</summary>
+          <p>Keep the person seated comfortably and calm. Loosen tight clothing. Do not let them walk or exert themselves.</p>
+        </details>
+        <details class="aid-item">
+          <summary>Unconscious / Fainting</summary>
+          <p>Check breathing. Keep the airway clear and avoid giving water or food to a drowsy or unconscious patient.</p>
+        </details>
+        <details class="aid-item">
+          <summary>Burns or Choking</summary>
+          <p>For minor burns, gently run cool (not ice-cold) clean water for 10–15 minutes. Never apply toothpaste or oil.</p>
+        </details>
+      </div>
+    </div>
+  </main>
+
+  <div class="toast-container" id="toastContainer"></div>
+
+  <script src="https://www.gstatic.com/firebasejs/11.6.0/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/11.6.0/firebase-auth-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/11.6.0/firebase-firestore-compat.js"></script>
+  <script src="shared/hospital-data.js"></script>
+  <script src="shared/firebase-config.js"></script>
+  <script src="shared/store.js"></script>
+  <script>
+    (function () {
+      const Store = window.AlRahmanStore;
+      let selectedType = "Ambulance Required";
+      let gpsData = { lat: null, lng: null, mapsUrl: "" };
+      let currentEmergencyId = null;
+      let lastWhatsappText = "";
+
+      function showToast(msg, type = "") {
+        const c = document.getElementById("toastContainer");
+        const el = document.createElement("div");
+        el.className = "toast " + type;
+        el.textContent = msg;
+        c.appendChild(el);
+        setTimeout(() => el.remove(), 3600);
+      }
+
+      function applySettings() {
+        const s = Store.getSettings();
+        const phone = s.primaryPhone || "+91 83186 75558";
+        const tel = "tel:" + Store.formatPhoneDigits(phone);
+        document.getElementById("navCallBtn").href = tel;
+        document.getElementById("heroCallPrimary").textContent = "📞 Call " + phone;
+        document.getElementById("heroCallPrimary").href = tel;
+        document.getElementById("confCallBtn").href = tel;
+        if (s.altPhone1) {
+          document.getElementById("heroCallAlt").textContent = "📞 Alt: " + s.altPhone1;
+          document.getElementById("heroCallAlt").href = "tel:" + Store.formatPhoneDigits(s.altPhone1);
+        }
+        document.getElementById("managerWaDisplay").textContent = "+" + Store.formatPhoneDigits(s.managerWhatsapp);
+      }
+
+      // Emergency Type selector
+      document.querySelectorAll("#typeGrid .type-btn").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          document.querySelectorAll("#typeGrid .type-btn").forEach((b) => b.classList.remove("active"));
+          btn.classList.add("active");
+          selectedType = btn.dataset.type;
+        });
+      });
+
+      // Area chips
+      document.querySelectorAll(".area-chip").forEach((chip) => {
+        chip.addEventListener("click", () => {
+          const el = document.getElementById("eAddress");
+          el.value = el.value ? el.value + ", " + chip.dataset.area : chip.dataset.area;
+        });
+      });
+
+      // GPS Live Location
+      document.getElementById("gpsBtn").addEventListener("click", () => {
+        const status = document.getElementById("gpsStatus");
+        if (!navigator.geolocation) {
+          status.textContent = "GPS not supported on this device. Please type your landmark.";
+          return;
+        }
+        status.textContent = "Getting your live GPS coordinates...";
+        navigator.geolocation.getCurrentPosition(
+          (pos) => {
+            const lat = Number(pos.coords.latitude.toFixed(6));
+            const lng = Number(pos.coords.longitude.toFixed(6));
+            const mapsUrl = `https://www.google.com/maps?q=${lat},${lng}`;
+            gpsData = { lat, lng, mapsUrl };
+            status.innerHTML = `✅ Live GPS attached: <a href="${mapsUrl}" target="_blank" style="color:var(--teal-600);text-decoration:underline;">${lat}, ${lng}</a>`;
+          },
+          () => {
+            status.textContent = "Could not fetch GPS (permission denied). Please type address & landmark.";
+          },
+          { enableHighAccuracy: true, timeout: 10000 }
+        );
+      });
+
+      function updateTracker(status) {
+        document.getElementById("trkPending").classList.add("done");
+        document.getElementById("trkDispatched").classList.toggle("done", status === "dispatched" || status === "completed");
+        document.getElementById("trkCompleted").classList.toggle("done", status === "completed");
+      }
+
+      document.getElementById("emergencyForm").addEventListener("submit", async (e) => {
+        e.preventDefault();
+        const submitBtn = e.target.querySelector("button[type='submit']");
+        const origLabel = submitBtn.innerHTML;
+        submitBtn.disabled = true;
+        submitBtn.textContent = "Sending Emergency Alert...";
+        const ageVal = document.getElementById("eAge").value.trim();
+        const rawNotes = document.getElementById("eNotes").value.trim();
+        const notes = [ageVal ? `Patient: ${ageVal}` : "", rawNotes].filter(Boolean).join(" | ");
+
+        let req;
+        try {
+          req = await Store.createEmergencyRequest({
+            patientName: document.getElementById("eName").value,
+            phone: document.getElementById("ePhone").value,
+            type: selectedType,
+            priority: document.getElementById("ePriority").value,
+            address: document.getElementById("eAddress").value,
+            notes,
+            gpsLat: gpsData.lat,
+            gpsLng: gpsData.lng,
+            mapsUrl: gpsData.mapsUrl
+          });
+        } catch (err) {
+          showToast(err && err.message ? err.message : "Alert fallback error — please call immediately!", "danger");
+          submitBtn.disabled = false;
+          submitBtn.innerHTML = origLabel;
+          return;
+        }
+        submitBtn.disabled = false;
+        submitBtn.innerHTML = origLabel;
+
+        currentEmergencyId = req.id;
+        lastWhatsappText = Store.buildEmergencyWhatsappText(req);
+        const managerNumber = Store.getSettings().managerWhatsapp;
+        const waUrl = Store.buildWhatsappUrl(managerNumber, lastWhatsappText);
+
+        document.getElementById("confId").textContent = req.id;
+        document.getElementById("confWaBtn").href = waUrl;
+        document.getElementById("waPreviewText").textContent = lastWhatsappText;
+        document.getElementById("formWrap").style.display = "none";
+        document.getElementById("confirmBox").classList.add("show");
+        updateTracker(req.status);
+
+        Store.playAlertTone("emergency");
+        showToast("Emergency logged & Manager WhatsApp alert ready!", "danger");
+
+        // Automatically launch WhatsApp Manager Alert in new tab
+        window.open(waUrl, "_blank", "noopener");
+      });
+
+      document.getElementById("copyAlertBtn").addEventListener("click", async () => {
+        try {
+          await navigator.clipboard.writeText(lastWhatsappText);
+          showToast("Emergency alert copied!", "success");
+        } catch (e) {
+          showToast("Select and copy the message box above.");
+        }
+      });
+
+      document.getElementById("newRequestBtn").addEventListener("click", () => {
+        document.getElementById("emergencyForm").reset();
+        gpsData = { lat: null, lng: null, mapsUrl: "" };
+        document.getElementById("gpsStatus").textContent = "Adds an exact Google Maps pin to the Manager WhatsApp alert.";
+        document.getElementById("confirmBox").classList.remove("show");
+        document.getElementById("formWrap").style.display = "block";
+        currentEmergencyId = null;
+      });
+
+      // Live status tracking synced from Admin Panel
+      Store.subscribe((ev) => {
+        if (ev.type === "settings_updated") applySettings();
+        if (currentEmergencyId && (ev.type === "emergency_status" || ev.type === "storage")) {
+          const item = Store.load().emergencies.find((x) => x.id === currentEmergencyId);
+          if (item) {
+            updateTracker(item.status);
+            if (item.status === "dispatched") {
+              showToast("Update: Hospital marked Ambulance Dispatched!", "success");
+            } else if (item.status === "completed") {
+              showToast("Update: Emergency request marked Completed.", "success");
+            }
+          }
+        }
+      });
+
+      applySettings();
+      Store.initPatientCloud().then(() => applySettings());
+    })();
+  </script>
+</body>
+</html>
