@@ -818,8 +818,71 @@
     @media (max-width: 640px) {
       .nav-chat-btn .chat-label { display: none; }
       .nav-chat-btn { padding: 8px 10px; }
-      .fab-live, .fab-ai { padding: 10px 15px; font-size: 0.82rem; }
-      .support-band { padding: 24px 20px; }
+      .support-band { padding: 24px 18px; }
+      .hero { padding: 28px 0 48px; }
+      .hero-ctas {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 9px;
+      }
+      .hero-ctas .btn {
+        width: 100%;
+        padding: 12px 10px;
+        font-size: 0.84rem;
+        white-space: normal;
+        text-align: center;
+      }
+      .site-footer {
+        padding-bottom: calc(92px + env(safe-area-inset-bottom, 0px));
+      }
+      /* Native-app style bottom quick bar on phones */
+      .fab-dock {
+        left: 10px;
+        right: 10px;
+        bottom: calc(10px + env(safe-area-inset-bottom, 0px));
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+        gap: 8px;
+        background: rgba(255, 255, 255, 0.94);
+        backdrop-filter: blur(18px);
+        -webkit-backdrop-filter: blur(18px);
+        border: 1px solid rgba(221, 232, 236, 0.95);
+        border-radius: 20px;
+        padding: 8px;
+        box-shadow: 0 16px 40px rgba(6, 48, 66, 0.22);
+      }
+      .fab-wa {
+        width: 46px;
+        height: 46px;
+        flex-shrink: 0;
+        box-shadow: none;
+      }
+      .fab-live, .fab-ai {
+        flex: 1;
+        justify-content: center;
+        padding: 11px 10px;
+        font-size: 0.82rem;
+        box-shadow: none;
+        animation: none;
+      }
+      .fab-ai span[data-i18n] {
+        white-space: nowrap;
+      }
+      /* Silky mobile bottom-sheet for AI + Live Chat */
+      .assistant-panel {
+        left: 0 !important;
+        right: 0 !important;
+        bottom: 0 !important;
+        width: 100% !important;
+        height: 84dvh !important;
+        border-radius: 24px 24px 0 0 !important;
+        padding-bottom: env(safe-area-inset-bottom, 0px);
+      }
+    }
+    @media (max-width: 380px) {
+      .hero-ctas { grid-template-columns: 1fr; }
+      .fab-live, .fab-ai { font-size: 0.76rem; gap: 5px; padding: 10px 7px; }
     }
     .fab-unread {
       position: absolute;
@@ -2307,6 +2370,10 @@
           });
         }, { threshold: 0.12 });
         document.querySelectorAll(".reveal").forEach((el) => io.observe(el));
+        // Safety fallback so no card stays hidden on older/budget mobile browsers
+        setTimeout(() => {
+          document.querySelectorAll(".reveal:not(.in-view)").forEach((el) => el.classList.add("in-view"));
+        }, 1800);
       }
 
       renderDynamicSections();
