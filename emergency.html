@@ -248,6 +248,7 @@
   </style>
 </head>
 <body>
+  <div class="scroll-progress" id="scrollProgress"></div>
   <header class="site-header">
     <div class="container nav-inner">
       <a href="index.html" class="brand">
@@ -289,7 +290,10 @@
     <!-- Form Card -->
     <div class="card">
       <div id="formWrap">
-        <h2 style="margin: 0 0 4px; color: var(--navy-900); font-size: 1.38rem;">🚑 Request Ambulance / Urgent Assistance</h2>
+          <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px;margin-bottom:6px;">
+            <h2 style="margin: 0; color: var(--navy-900); font-size: 1.38rem;">🚑 Request Ambulance / Urgent Assistance</h2>
+            <div class="cloud-banner" id="emCloudBadge">● Connecting...</div>
+          </div>
         <p style="margin: 0 0 18px; color: var(--text-muted); font-size: 0.9rem;">
           तुरंत सहायता के लिए नीचे विवरण भरें। सबमिट करते ही मैनेजर के WhatsApp पर अलर्ट मैसेज खुल जाएगा।
         </p>
@@ -573,7 +577,11 @@
         updateTracker(req.status);
 
         Store.playAlertTone("emergency");
-        showToast("Emergency logged & Manager WhatsApp alert ready!", "danger");
+        if (req.synced === "cloud") {
+          showToast("✅ Emergency Alert sent LIVE to Hospital Admin & WhatsApp ready!", "danger");
+        } else {
+          showToast("⚠️ WhatsApp Alert Ready! (Admin Cloud sync needs Anonymous Auth enabled in Firebase Console)", "danger");
+        }
 
         // Automatically launch WhatsApp Manager Alert in new tab
         window.open(waUrl, "_blank", "noopener");
@@ -613,8 +621,35 @@
         }
       });
 
+      function updateEmCloudBadge() {
+        const b = document.getElementById("emCloudBadge");
+        if (!b) return;
+        const cs = Store.getCloudState();
+        if (cs.mode === "cloud") {
+          b.classList.remove("warn");
+          b.textContent = "● Cloud Live";
+        } else if (cs.mode === "connecting") {
+          b.classList.remove("warn");
+          b.textContent = "● Connecting...";
+        } else {
+          b.classList.add("warn");
+          b.textContent = "⚠ Local Only (WhatsApp Still Active)";
+          b.title = cs.reason || "";
+        }
+      }
+      Store.subscribe((ev) => {
+        if (ev.type === "cloud_status") updateEmCloudBadge();
+      });
+
+      const sp = document.getElementById("scrollProgress");
+      window.addEventListener("scroll", () => {
+        const max = document.documentElement.scrollHeight - window.innerHeight;
+        sp.style.width = max > 0 ? Math.min(100, (window.scrollY / max) * 100) + "%" : "0%";
+      }, { passive: true });
+
       applySettings();
-      Store.initPatientCloud().then(() => applySettings());
+      updateEmCloudBadge();
+      Store.initPatientCloud().then(() => { applySettings(); updateEmCloudBadge(); });
     })();
   </script>
 </body>
