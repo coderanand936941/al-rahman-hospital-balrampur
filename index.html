@@ -1072,10 +1072,9 @@
           <button type="button" id="langEn" class="active">EN</button>
           <button type="button" id="langHi">हिं</button>
         </div>
-        <button type="button" class="btn btn-sm nav-chat-btn" id="navLiveChatBtn" title="Live Chat with Admin">
+        <button type="button" class="btn btn-sm nav-chat-btn" id="navLiveChatBtn" title="Live Chat with Reception">
           💬 <span class="chat-label">Live Chat</span>
         </button>
-        <a href="https://coderanand936941.github.io/al-rahman-hospital-balrampur-admin/" target="_blank" rel="noopener" class="btn btn-ghost btn-sm nav-admin-btn" data-i18n="navAdmin">Admin</a>
         <a href="emergency.html" class="btn btn-emergency btn-emergency-pulse btn-sm btn-nav-emerg">
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M10.29 3.86 1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0Z"/><path d="M12 9v4M12 17h.01"/></svg>
           <span class="emerg-label" data-i18n="navEmergency">Emergency</span>
@@ -1094,8 +1093,7 @@
     <a href="#ayushman" data-i18n="navAyushman">Ayushman</a>
     <a href="#reviews" data-i18n="navReviews">Reviews</a>
     <a href="#contact" data-i18n="navContact">Contact</a>
-    <a href="#" id="mobileLiveChatBtn" style="color: var(--teal-600);">💬 Live Chat with Admin</a>
-    <a href="https://coderanand936941.github.io/al-rahman-hospital-balrampur-admin/" target="_blank" rel="noopener" data-i18n="navAdmin">Admin Portal</a>
+    <a href="#" id="mobileLiveChatBtn" style="color: var(--teal-600);">💬 Live Chat with Reception</a>
     <a href="emergency.html" style="color: var(--red-600);">🚨 Emergency / Ambulance</a>
   </div>
 
@@ -1116,9 +1114,12 @@
         </p>
 
         <div class="hero-ctas">
-          <button type="button" class="btn btn-primary btn-lg" id="heroChatBtn">
+          <button type="button" class="btn btn-primary btn-lg" id="heroBookBtn">
+            📅 <span>Book Appointment</span>
+          </button>
+          <button type="button" class="btn btn-teal btn-lg" id="heroChatBtn">
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
-            <span data-i18n="heroCtaChat">Message Hospital</span>
+            <span data-i18n="heroCtaChat">Live Chat</span>
           </button>
           <a href="emergency.html" class="btn btn-emergency btn-lg">
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M10.29 3.86 1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0Z"/><path d="M12 9v4M12 17h.01"/></svg>
@@ -1340,6 +1341,8 @@
                 <span>Open 24 Hours (Monday – Sunday)</span><br/>
                 <span style="font-size: 0.8rem;">General OPD typically 10:00 AM – 10:00 PM</span>
               </div>
+              <button type="button" class="btn btn-ghost btn-sm" id="copyAddrBtn" style="margin-top:8px;">📋 Copy Address & Plus Code</button>
+              <button type="button" class="btn btn-ghost btn-sm" id="shareSiteBtn" style="margin-top:8px;">🔗 Share Hospital Link</button>
             </div>
           </div>
           <iframe
@@ -1353,11 +1356,11 @@
 
         <div class="message-form-card reveal">
           <div style="display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:10px;">
-            <div class="live-badge" style="margin-bottom:0;"><span class="notice-dot"></span> Connected Live to Hospital Admin Inbox</div>
+            <div class="live-badge" style="margin-bottom:0;"><span class="notice-dot"></span> Connected Live to Hospital Reception</div>
             <div class="cloud-banner" id="contactCloudBadge">● Connecting...</div>
           </div>
-          <h3 style="margin: 0 0 6px; color: var(--navy-900); font-size: 1.32rem;" data-i18n="msgFormTitle">Send a Live Message to Admin</h3>
-          <p style="margin: 0 0 20px; font-size: 0.9rem; color: var(--text-muted);" data-i18n="msgFormSub">Your message appears immediately in the Hospital Admin Inbox with real-time reply chat.</p>
+          <h3 style="margin: 0 0 6px; color: var(--navy-900); font-size: 1.32rem;" data-i18n="msgFormTitle">Send a Live Message to Reception</h3>
+          <p style="margin: 0 0 20px; font-size: 0.9rem; color: var(--text-muted);" data-i18n="msgFormSub">Your message appears immediately at our Hospital Reception Desk with real-time reply chat.</p>
 
           <form id="contactForm" class="form-grid">
             <div class="field">
@@ -1391,6 +1394,35 @@
             </div>
           </form>
         </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Smart FAQ Section -->
+  <section class="section" id="faq">
+    <div class="container" style="max-width: 860px;">
+      <div class="section-head center">
+        <span class="eyebrow">Helpful Answers</span>
+        <h2 class="section-title">Frequently Asked Questions</h2>
+        <p class="section-sub">Quick verified answers for patients visiting Al-Rahman Hospital, Balrampur.</p>
+      </div>
+      <div style="display:flex;flex-direction:column;gap:12px;">
+        <details class="review-card" style="cursor:pointer;" open>
+          <summary style="font-weight:800;color:var(--navy-900);">Is Ayushman Bharat PM-JAY cashless treatment available?</summary>
+          <p style="margin-top:10px;">Yes. Al-Rahman Hospital is empanelled under Ayushman Bharat PM-JAY. Bring your valid Ayushman Card, Aadhaar Card, and previous medical reports to verify procedure eligibility at reception.</p>
+        </details>
+        <details class="review-card" style="cursor:pointer;">
+          <summary style="font-weight:800;color:var(--navy-900);">What are the emergency and OPD timings?</summary>
+          <p style="margin-top:10px;">Emergency & inpatient services are open <strong>24 hours a day, 7 days a week</strong>. General OPD hours are typically 10:00 AM – 10:00 PM. Call +91 83186 75558 or use Live Chat to confirm visiting specialist schedules.</p>
+        </details>
+        <details class="review-card" style="cursor:pointer;">
+          <summary style="font-weight:800;color:var(--navy-900);">How does the Emergency Ambulance & Live GPS Tracking work?</summary>
+          <p style="margin-top:10px;">Open the <strong>Emergency</strong> page, optionally sign in with Google, tap <strong>Share Live GPS Tracking</strong>, and submit your details. An immediate alert is sent to our emergency desk along with a pre-filled WhatsApp alert to the Hospital Manager.</p>
+        </details>
+        <details class="review-card" style="cursor:pointer;">
+          <summary style="font-weight:800;color:var(--navy-900);">Are digital payments and wheelchair access available?</summary>
+          <p style="margin-top:10px;">Yes. Credit cards, debit cards, and NFC mobile payments are accepted, and both the entrance and parking area are wheelchair-accessible.</p>
+        </details>
       </div>
     </div>
   </section>
@@ -1432,7 +1464,7 @@
           <ul class="footer-links">
             <li><a href="index.html">Main Website</a></li>
             <li><a href="emergency.html">Emergency & Ambulance</a></li>
-            <li><a href="https://coderanand936941.github.io/al-rahman-hospital-balrampur-admin/" target="_blank" rel="noopener">Admin Live Chat Portal</a></li>
+            <li><a href="#faq">Helpful FAQ</a></li>
           </ul>
         </div>
         <div>
@@ -1455,7 +1487,7 @@
       </div>
       <div class="footer-bottom">
         <span>© 2026 Al-Rahman Hospital, Balrampur (UP). All rights reserved.</span>
-        <span>Zero-API Live Website • AI Assistant + Real-Time Admin Chat + Emergency WhatsApp Alert</span>
+        <span>24×7 Multi-Specialty Care • Ayushman Bharat PM-JAY Empanelled</span>
       </div>
     </div>
   </footer>
@@ -1507,7 +1539,7 @@
       </form>
     </div>
 
-    <!-- Live Chat Tab (Synced Real-Time with admin.html) -->
+    <!-- Live Chat Tab (Synced Real-Time with Reception Desk) -->
     <div class="ap-pane" id="paneLive">
       <div class="ap-messages" id="liveMessages"></div>
       <form class="ap-input-bar" id="liveForm" style="display: none;">
@@ -1518,6 +1550,44 @@
       </form>
     </div>
   </aside>
+
+  <!-- Appointment Callback Request Modal -->
+  <div id="apptModal" style="display:none;position:fixed;inset:0;z-index:260;background:rgba(4,30,43,0.62);backdrop-filter:blur(6px);align-items:center;justify-content:center;padding:18px;">
+    <div style="background:#fff;border-radius:24px;padding:28px;width:min(460px,100%);box-shadow:var(--shadow-lg);animation:popUp 0.24s var(--ease-spring) both;">
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:14px;">
+        <h3 style="margin:0;color:var(--navy-900);font-size:1.25rem;">📅 Book Appointment Callback</h3>
+        <button type="button" id="closeApptModal" style="border:none;background:var(--sky-50);width:34px;height:34px;border-radius:999px;font-size:1.2rem;cursor:pointer;">×</button>
+      </div>
+      <form id="apptForm" style="display:flex;flex-direction:column;gap:12px;">
+        <div class="field"><label>Patient Name *</label><input id="aName" required placeholder="Full name" /></div>
+        <div class="field"><label>Mobile Number *</label><input id="aPhone" type="tel" required placeholder="10-digit number" /></div>
+        <div class="form-grid">
+          <div class="field">
+            <label>Department</label>
+            <select id="aDept">
+              <option>ENT (Ear, Nose & Throat)</option>
+              <option>Eye Care / Cataract</option>
+              <option>General Physician</option>
+              <option>Gynecology</option>
+              <option>General / Laparoscopic Surgery</option>
+              <option>Speech Therapy</option>
+              <option>Ayushman Bharat Inquiry</option>
+            </select>
+          </div>
+          <div class="field">
+            <label>Preferred Slot</label>
+            <select id="aSlot">
+              <option>Morning (10 AM – 1 PM)</option>
+              <option>Afternoon (1 PM – 5 PM)</option>
+              <option>Evening (5 PM – 9 PM)</option>
+            </select>
+          </div>
+        </div>
+        <div class="field"><label>Preferred Date</label><input id="aDate" type="date" /></div>
+        <button type="submit" class="btn btn-primary btn-lg">Confirm Callback Request</button>
+      </form>
+    </div>
+  </div>
 
   <div class="toast-container" id="toastContainer"></div>
 
@@ -1837,13 +1907,12 @@
           form.style.display = "none";
           box.innerHTML = `
             <form class="live-intro-box" id="quickStartChatForm">
-              <h4>💬 Start Live Chat with Hospital Admin</h4>
-              <p>Send a message right now — it appears instantaneously in the Hospital Admin Panel where they can reply live.</p>
+              <h4>💬 Start Live Chat with Hospital Reception</h4>
+              <p>Send a message right now — our reception support team receives it instantly and replies live right here.</p>
               <div class="field"><label>Name</label><input id="qsName" required placeholder="Your name" /></div>
               <div class="field"><label>Mobile Number</label><input id="qsPhone" required placeholder="10-digit mobile" /></div>
               <div class="field"><label>Message</label><textarea id="qsMsg" required style="min-height:70px;" placeholder="How can our hospital help you?"></textarea></div>
               <button type="submit" class="btn btn-primary btn-sm">Start Live Chat</button>
-              <a href="https://coderanand936941.github.io/al-rahman-hospital-balrampur-admin/" target="_blank" rel="noopener" style="font-size:0.75rem;color:var(--teal-600);font-weight:700;text-align:center;">Open Admin Portal ↗</a>
             </form>`;
           document.getElementById("quickStartChatForm").addEventListener("submit", async (e) => {
             e.preventDefault();
@@ -1974,6 +2043,46 @@
       document.getElementById("bandAiBtn").addEventListener("click", () => openDrawer("ai"));
       document.getElementById("apClose").addEventListener("click", closeDrawer);
       document.getElementById("heroChatBtn").addEventListener("click", () => openDrawer("live"));
+      const apptModal = document.getElementById("apptModal");
+      document.getElementById("heroBookBtn").addEventListener("click", () => {
+        apptModal.style.display = "flex";
+        document.getElementById("aDate").value = new Date().toISOString().slice(0, 10);
+      });
+      document.getElementById("closeApptModal").addEventListener("click", () => apptModal.style.display = "none");
+      apptModal.addEventListener("click", (e) => { if (e.target === apptModal) apptModal.style.display = "none"; });
+      document.getElementById("apptForm").addEventListener("submit", async (e) => {
+        e.preventDefault();
+        const name = document.getElementById("aName").value.trim();
+        const phone = document.getElementById("aPhone").value.trim();
+        const dept = document.getElementById("aDept").value;
+        const slot = document.getElementById("aSlot").value;
+        const date = document.getElementById("aDate").value || "Earliest available";
+        const msg = `📅 Appointment Request\nDepartment: ${dept}\nDate: ${date}\nPreferred Slot: ${slot}`;
+        const res = await Store.createOrAppendPatientMessage({
+          patientName: name,
+          phone,
+          topic: `Appointment: ${dept}`,
+          text: msg
+        });
+        apptModal.style.display = "none";
+        document.getElementById("apptForm").reset();
+        showToast(res && res.synced === "cloud" ? "✅ Appointment request sent to Reception!" : "⚠️ Saved locally — please also call or WhatsApp reception.", res && res.synced === "cloud" ? "success" : "danger");
+        openDrawer("live");
+      });
+
+      const copyAddrBtn = document.getElementById("copyAddrBtn");
+      if (copyAddrBtn) copyAddrBtn.addEventListener("click", async () => {
+        try {
+          await navigator.clipboard.writeText("Al-Rahman Hospital, Near Civil Lines, Bus Station Rd, Mohalla Chikni, Balrampur, UP 271201 (Plus Code: C5HF+H3)");
+          showToast("📋 Hospital address copied!", "success");
+        } catch (e) {}
+      });
+      const shareSiteBtn = document.getElementById("shareSiteBtn");
+      if (shareSiteBtn) shareSiteBtn.addEventListener("click", async () => {
+        const shareData = { title: "Al-Rahman Hospital, Balrampur", text: "24×7 Multi-Specialty & Emergency Care (Ayushman Bharat PM-JAY)", url: location.href };
+        if (navigator.share) { try { await navigator.share(shareData); return; } catch (e) {} }
+        try { await navigator.clipboard.writeText(location.href); showToast("🔗 Website link copied!", "success"); } catch (e) {}
+      });
       document.getElementById("openLiveChatFromForm").addEventListener("click", () => openDrawer("live"));
       document.getElementById("ayAiBtn").addEventListener("click", () => {
         openDrawer("ai");
